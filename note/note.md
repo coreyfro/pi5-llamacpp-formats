@@ -159,7 +159,7 @@ All of this reflects our best knowledge at the time of measurement. Corrections 
 
 # 8. Reproducibility and AI use
 
-**Reproducing it.** The repository (https://github.com/coreyfro/pi5-llamacpp-formats) holds the build flags (CMake caches), file hashes and tensor histograms, the measurement harness, the raw per-row CSVs with sha256 checksums, the analysis script (which regenerates every table byte for byte), the script that generates this note's tables, and the pre-registration with its amendments. A 15-minute check needs only builds A and C and two files:
+**Reproducing it.** The repository (https://github.com/coreyfro/pi5-llamacpp-formats; archived as v1.0 at https://doi.org/10.5281/zenodo.24663490) holds the build flags (CMake caches), file hashes and tensor histograms, the measurement harness, the raw per-row CSVs with sha256 checksums, the analysis script (which regenerates every table byte for byte), the script that generates this note's tables, and the pre-registration with its amendments. A 15-minute check needs only builds A and C and two files:
 
 ```
 for b in build-generic build-default; do for m in Q4_0 Q3_K_S; do

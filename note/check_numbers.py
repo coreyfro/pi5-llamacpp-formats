@@ -33,7 +33,7 @@ CONSTANTS = {
     '1.3': 'Hermes g low', '4.7': 'Corey R_A low; earlier 4.7x', '5.3': 'Corey R_A high',
     '5.9': 'Hermes R_A high', '3.2': 'Arm paper', '±10': 'decode rule',
     # October campaign (bench/csv/clean_pi_cpu.csv)
-    '42.5': 'Q4_0 3B stock', '38.59': "Corey's hand reproduction 2026-11-29 (raw: ~/repro_15min.txt)", '4.69': '42.50/9.07', '4.76': '8B 17.50/3.68',
+    '10.5281': 'DOI prefix (Zenodo)', '42.5': 'Q4_0 3B stock', '38.59': "Corey's hand reproduction 2026-11-29 (raw: ~/repro_15min.txt)", '4.69': '42.50/9.07', '4.76': '8B 17.50/3.68',
     # pitfalls (raw/char_*, raw/b4_diag_watch.txt, raw/diag_compact.txt, raw/qual4*, rehearsal b3rev6)
     '84': '°C', '87': '°C', '75': 'PWM', '255': 'PWM max', '80': '°C', '55': 'MHz steps',
     '1.80': 'GHz min observed', '2.6': '% rehearsal control', '36.0': 'diag', '38.0': 'diag',

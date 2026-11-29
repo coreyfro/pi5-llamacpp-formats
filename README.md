@@ -1,5 +1,7 @@
 # Which llama.cpp formats are fast on a Raspberry Pi 5?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24663490.svg)](https://doi.org/10.5281/zenodo.24663490)
+
 On a Raspberry Pi 5, llama.cpp processes prompts **4.7× more slowly with Q3_K_S than with Q4_0**. That gap is almost entirely **kernel coverage**: Q4_0 has an optimized "repacked" fast path on this CPU and Q3_K_S has none. With all fast paths switched off, Q4_0 is only 1.16× faster.
 
 **The note:** [`note/note.pdf`](note/note.pdf), with Markdown source in [`note/note.md`](note/note.md).
@@ -62,7 +64,7 @@ AI assistance was used throughout: Claude (Anthropic) for planning, review and d
 
 ## Citing
 
-Corey McGuire. *Which llama.cpp formats are fast on a Raspberry Pi 5? Kernel coverage, not format, explains the prefill gap.* 2026. DOI: added after the first release.
+Corey McGuire. *Which llama.cpp formats are fast on a Raspberry Pi 5? Kernel coverage, not format, explains the prefill gap.* 2026. DOI: [10.5281/zenodo.24663490](https://doi.org/10.5281/zenodo.24663490)
 
 ## License
 
