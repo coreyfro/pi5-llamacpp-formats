@@ -4,7 +4,21 @@
 
 On a Raspberry Pi 5, llama.cpp processes prompts **4.7× more slowly with Q3_K_S than with Q4_0**. That gap is almost entirely **kernel coverage**: Q4_0 has an optimized "repacked" fast path on this CPU and Q3_K_S has none. With all fast paths switched off, Q4_0 is only 1.16× faster.
 
+Repacking happens in RAM when the model loads: **your GGUF files stay exactly as they are.** **The catch is memory.** The repacked copy sits alongside the original, so peak memory roughly doubles (1.9×). On an 8 GB board, Q8_0 pushed the system into swap.
+
 **The note:** [`note/note.pdf`](note/note.pdf), with Markdown source in [`note/note.md`](note/note.md).
+
+## Try it on your own board (15 minutes)
+
+Don't take our word for it. Build llama.cpp twice: the default build, and a generic build with `-DGGML_CPU_REPACK=OFF -DGGML_LLAMAFILE=OFF`. Make a Q4_0 and a Q3_K_S file of any small model, then run:
+
+```
+for b in build-generic build-default; do for m in Q4_0 Q3_K_S; do
+  GGML_DISABLE_VULKAN=1 ./$b/bin/llama-bench -m model-$m.gguf -ngl 0 -p 512 -n 0 -r 3 -t 4
+done; done
+```
+
+With our files (Hermes 3 3B) on a Pi 5, the Q4_0 ÷ Q3_K_S ratio comes out at about 1.16 in the generic build and about 4.7 in the default build. If your board gives something different, we'd like to hear about it.
 
 ## What to run on a Pi 5
 
@@ -27,22 +41,10 @@ Hermes 3 3B, llama.cpp b9459 (commit 5aa3a6459), Raspberry Pi 5 8 GB, CPU fixed 
 
 - **Prompt-heavy work:** Q4_0, then IQ4_NL, then the Q4_K family. The Q3_K and Q2_K formats are 3.6–4.7× slower than Q4_0, even though they're smaller.
 - **Generation-heavy work:** speed follows file size from 4 bits up. Going below 4 bits buys less speed than the size suggests.
-- **Memory:** repacked formats roughly double peak memory, so leave headroom on 8 GB.
+- **Memory:** repacked formats roughly double peak memory (1.9×), so leave headroom on 8 GB.
 - **Quality** was not measured here.
 
 These numbers hold for this CPU class (Cortex-A76: dotprod, no i8mm) and this commit. They reflect our best knowledge at the time of measurement (2026-11-21). Corrections are welcome: please open an issue.
-
-## Check it on your own board (15 minutes)
-
-Build llama.cpp twice: the default build, and a generic build with `-DGGML_CPU_REPACK=OFF -DGGML_LLAMAFILE=OFF`. Make a Q4_0 and a Q3_K_S file of any small model, then run:
-
-```
-for b in build-generic build-default; do for m in Q4_0 Q3_K_S; do
-  GGML_DISABLE_VULKAN=1 ./$b/bin/llama-bench -m model-$m.gguf -ngl 0 -p 512 -n 0 -r 3 -t 4
-done; done
-```
-
-With our files (Hermes 3 3B) on a Pi 5, the Q4_0 ÷ Q3_K_S ratio comes out at about 1.16 in the generic build and about 4.7 in the default build. If your board gives something different, we'd like to hear about it.
 
 ## What's here
 
