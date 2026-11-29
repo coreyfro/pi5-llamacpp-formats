@@ -1,0 +1,301 @@
+table,item,arm,file,value,unit,verdict,row_id,note
+speed,pp512,A,3b-mx-IQ4_NL.gguf,26.6395,t/s,,b4a2_matrix.csv#41,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-IQ4_NL.gguf,5.7911,t/s,,b4a2_matrix.csv#42,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-IQ4_NL.gguf,0.6908,ratio,,b4a2_matrix.csv#41,
+speed,pp512,B,3b-mx-IQ4_NL.gguf,9.4482,t/s,,b4a2_matrix.csv#43,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-IQ4_NL.gguf,5.7693,t/s,,b4a2_matrix.csv#44,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-IQ4_NL.gguf,0.6773,ratio,,b4a2_matrix.csv#43,
+speed,pp512,C,3b-mx-IQ4_NL.gguf,9.4458,t/s,,b4a2_matrix.csv#45,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-IQ4_NL.gguf,5.7610,t/s,,b4a2_matrix.csv#46,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-IQ4_NL.gguf,1.0000,ratio,,b4a2_matrix.csv#45,
+speed,pp512,D,3b-mx-IQ4_NL.gguf,26.6210,t/s,,b4a2_matrix.csv#47,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-IQ4_NL.gguf,5.8108,t/s,,b4a2_matrix.csv#48,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-IQ4_NL.gguf,0.6909,ratio,,b4a2_matrix.csv#47,
+speed,pp512,A,3b-mx-Q2_K.gguf,8.9348,t/s,,b4a2_matrix.csv#95,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-Q2_K.gguf,6.5969,t/s,,b4a2_matrix.csv#96,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-Q2_K.gguf,0.2317,ratio,,b4a2_matrix.csv#95,
+speed,pp512,B,3b-mx-Q2_K.gguf,8.9388,t/s,,b4a2_matrix.csv#89,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-Q2_K.gguf,6.5535,t/s,,b4a2_matrix.csv#90,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-Q2_K.gguf,0.6408,ratio,,b4a2_matrix.csv#89,
+speed,pp512,C,3b-mx-Q2_K.gguf,8.9359,t/s,,b4a2_matrix.csv#91,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-Q2_K.gguf,6.5707,t/s,,b4a2_matrix.csv#92,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-Q2_K.gguf,0.9460,ratio,,b4a2_matrix.csv#91,
+speed,pp512,D,3b-mx-Q2_K.gguf,8.9342,t/s,,b4a2_matrix.csv#93,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-Q2_K.gguf,6.5963,t/s,,b4a2_matrix.csv#94,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-Q2_K.gguf,0.2319,ratio,,b4a2_matrix.csv#93,
+speed,pp512,A,3b-mx-Q3_K_M.gguf,10.6873,t/s,,b4a2_matrix.csv#85,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-Q3_K_M.gguf,5.9882,t/s,,b4a2_matrix.csv#86,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-Q3_K_M.gguf,0.2771,ratio,,b4a2_matrix.csv#85,
+speed,pp512,B,3b-mx-Q3_K_M.gguf,9.6396,t/s,,b4a2_matrix.csv#87,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-Q3_K_M.gguf,5.9323,t/s,,b4a2_matrix.csv#88,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-Q3_K_M.gguf,0.6910,ratio,,b4a2_matrix.csv#87,
+speed,pp512,C,3b-mx-Q3_K_M.gguf,9.6400,t/s,,b4a2_matrix.csv#81,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-Q3_K_M.gguf,5.9487,t/s,,b4a2_matrix.csv#82,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-Q3_K_M.gguf,1.0205,ratio,,b4a2_matrix.csv#81,
+speed,pp512,D,3b-mx-Q3_K_M.gguf,10.6828,t/s,,b4a2_matrix.csv#83,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-Q3_K_M.gguf,5.9866,t/s,,b4a2_matrix.csv#84,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-Q3_K_M.gguf,0.2772,ratio,,b4a2_matrix.csv#83,
+speed,pp512,A,3b-mx-Q3_K_S.gguf,8.1530,t/s,,"b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19",median of 3 launch means (Amendment 3(b))
+speed,tg128,A,3b-mx-Q3_K_S.gguf,6.1497,t/s,,"b4a2_matrix.csv#16,b4a2_matrix.csv#18,b4a2_matrix.csv#20",median of 3 launch means (Amendment 3(b))
+speed_ratio,pp512/Q4_0,A,3b-mx-Q3_K_S.gguf,0.2114,ratio,,"b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19",
+speed,pp512,B,3b-mx-Q3_K_S.gguf,8.1529,t/s,,"b4a2_matrix.csv#21,b4a2_matrix.csv#23,b4a2_matrix.csv#25",median of 3 launch means (Amendment 3(b))
+speed,tg128,B,3b-mx-Q3_K_S.gguf,6.1063,t/s,,"b4a2_matrix.csv#22,b4a2_matrix.csv#24,b4a2_matrix.csv#26",median of 3 launch means (Amendment 3(b))
+speed_ratio,pp512/Q4_0,B,3b-mx-Q3_K_S.gguf,0.5845,ratio,,"b4a2_matrix.csv#21,b4a2_matrix.csv#23,b4a2_matrix.csv#25",
+speed,pp512,C,3b-mx-Q3_K_S.gguf,8.1518,t/s,,"b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31",median of 3 launch means (Amendment 3(b))
+speed,tg128,C,3b-mx-Q3_K_S.gguf,5.9844,t/s,,"b4a2_matrix.csv#28,b4a2_matrix.csv#30,b4a2_matrix.csv#32",median of 3 launch means (Amendment 3(b))
+speed_ratio,pp512/Q4_0,C,3b-mx-Q3_K_S.gguf,0.8630,ratio,,"b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31",
+speed,pp512,D,3b-mx-Q3_K_S.gguf,8.1514,t/s,,"b4a2_matrix.csv#9,b4a2_matrix.csv#11,b4a2_matrix.csv#13",median of 3 launch means (Amendment 3(b))
+speed,tg128,D,3b-mx-Q3_K_S.gguf,6.1508,t/s,,"b4a2_matrix.csv#10,b4a2_matrix.csv#12,b4a2_matrix.csv#14",median of 3 launch means (Amendment 3(b))
+speed_ratio,pp512/Q4_0,D,3b-mx-Q3_K_S.gguf,0.2115,ratio,,"b4a2_matrix.csv#9,b4a2_matrix.csv#11,b4a2_matrix.csv#13",
+speed,pp512,A,3b-mx-Q4_0.gguf,38.5628,t/s,,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61",median of 3 launch means (Amendment 3(b))
+speed,tg128,A,3b-mx-Q4_0.gguf,5.8253,t/s,,"b4a2_matrix.csv#58,b4a2_matrix.csv#60,b4a2_matrix.csv#62",median of 3 launch means (Amendment 3(b))
+speed_ratio,pp512/Q4_0,A,3b-mx-Q4_0.gguf,1.0000,ratio,,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61",
+speed,pp512,B,3b-mx-Q4_0.gguf,13.9492,t/s,,"b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67",median of 3 launch means (Amendment 3(b))
+speed,tg128,B,3b-mx-Q4_0.gguf,5.8001,t/s,,"b4a2_matrix.csv#64,b4a2_matrix.csv#66,b4a2_matrix.csv#68",median of 3 launch means (Amendment 3(b))
+speed_ratio,pp512/Q4_0,B,3b-mx-Q4_0.gguf,1.0000,ratio,,"b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67",
+speed,pp512,C,3b-mx-Q4_0.gguf,9.4459,t/s,,"b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73",median of 3 launch means (Amendment 3(b))
+speed,tg128,C,3b-mx-Q4_0.gguf,5.8119,t/s,,"b4a2_matrix.csv#70,b4a2_matrix.csv#72,b4a2_matrix.csv#74",median of 3 launch means (Amendment 3(b))
+speed_ratio,pp512/Q4_0,C,3b-mx-Q4_0.gguf,1.0000,ratio,,"b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73",
+speed,pp512,D,3b-mx-Q4_0.gguf,38.5335,t/s,,"b4a2_matrix.csv#75,b4a2_matrix.csv#77,b4a2_matrix.csv#79",median of 3 launch means (Amendment 3(b))
+speed,tg128,D,3b-mx-Q4_0.gguf,5.8267,t/s,,"b4a2_matrix.csv#76,b4a2_matrix.csv#78,b4a2_matrix.csv#80",median of 3 launch means (Amendment 3(b))
+speed_ratio,pp512/Q4_0,D,3b-mx-Q4_0.gguf,1.0000,ratio,,"b4a2_matrix.csv#75,b4a2_matrix.csv#77,b4a2_matrix.csv#79",
+speed,pp512,A,3b-mx-Q4_K_M.gguf,21.8764,t/s,,b4a2_matrix.csv#7,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-Q4_K_M.gguf,5.5213,t/s,,b4a2_matrix.csv#8,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-Q4_K_M.gguf,0.5673,ratio,,b4a2_matrix.csv#7,
+speed,pp512,B,3b-mx-Q4_K_M.gguf,12.2955,t/s,,b4a2_matrix.csv#1,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-Q4_K_M.gguf,5.5440,t/s,,b4a2_matrix.csv#2,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-Q4_K_M.gguf,0.8814,ratio,,b4a2_matrix.csv#1,
+speed,pp512,C,3b-mx-Q4_K_M.gguf,12.2738,t/s,,b4a2_matrix.csv#3,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-Q4_K_M.gguf,5.5407,t/s,,b4a2_matrix.csv#4,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-Q4_K_M.gguf,1.2994,ratio,,b4a2_matrix.csv#3,
+speed,pp512,D,3b-mx-Q4_K_M.gguf,21.8136,t/s,,b4a2_matrix.csv#5,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-Q4_K_M.gguf,5.5176,t/s,,b4a2_matrix.csv#6,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-Q4_K_M.gguf,0.5661,ratio,,b4a2_matrix.csv#5,
+speed,pp512,A,3b-mx-Q4_K_S.gguf,22.1897,t/s,,b4a2_matrix.csv#37,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-Q4_K_S.gguf,5.7721,t/s,,b4a2_matrix.csv#38,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-Q4_K_S.gguf,0.5754,ratio,,b4a2_matrix.csv#37,
+speed,pp512,B,3b-mx-Q4_K_S.gguf,13.8267,t/s,,b4a2_matrix.csv#39,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-Q4_K_S.gguf,5.7911,t/s,,b4a2_matrix.csv#40,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-Q4_K_S.gguf,0.9912,ratio,,b4a2_matrix.csv#39,
+speed,pp512,C,3b-mx-Q4_K_S.gguf,13.8313,t/s,,b4a2_matrix.csv#33,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-Q4_K_S.gguf,5.5919,t/s,,b4a2_matrix.csv#34,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-Q4_K_S.gguf,1.4643,ratio,,b4a2_matrix.csv#33,
+speed,pp512,D,3b-mx-Q4_K_S.gguf,22.1748,t/s,,b4a2_matrix.csv#35,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-Q4_K_S.gguf,5.7631,t/s,,b4a2_matrix.csv#36,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-Q4_K_S.gguf,0.5755,ratio,,b4a2_matrix.csv#35,
+speed,pp512,A,3b-mx-Q5_K_M.gguf,18.5975,t/s,,b4a2_matrix.csv#99,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-Q5_K_M.gguf,4.6647,t/s,,b4a2_matrix.csv#100,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-Q5_K_M.gguf,0.4823,ratio,,b4a2_matrix.csv#99,
+speed,pp512,B,3b-mx-Q5_K_M.gguf,8.8590,t/s,,b4a2_matrix.csv#101,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-Q5_K_M.gguf,4.6101,t/s,,b4a2_matrix.csv#102,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-Q5_K_M.gguf,0.6351,ratio,,b4a2_matrix.csv#101,
+speed,pp512,C,3b-mx-Q5_K_M.gguf,8.8535,t/s,,b4a2_matrix.csv#103,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-Q5_K_M.gguf,4.6130,t/s,,b4a2_matrix.csv#104,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-Q5_K_M.gguf,0.9373,ratio,,b4a2_matrix.csv#103,
+speed,pp512,D,3b-mx-Q5_K_M.gguf,18.5699,t/s,,b4a2_matrix.csv#97,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-Q5_K_M.gguf,4.6775,t/s,,b4a2_matrix.csv#98,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-Q5_K_M.gguf,0.4819,ratio,,b4a2_matrix.csv#97,
+speed,pp512,A,3b-mx-Q6_K.gguf,18.6871,t/s,,b4a2_matrix.csv#105,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-Q6_K.gguf,4.2135,t/s,,b4a2_matrix.csv#106,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-Q6_K.gguf,0.4846,ratio,,b4a2_matrix.csv#105,
+speed,pp512,B,3b-mx-Q6_K.gguf,6.7886,t/s,,b4a2_matrix.csv#107,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-Q6_K.gguf,4.1154,t/s,,b4a2_matrix.csv#108,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-Q6_K.gguf,0.4867,ratio,,b4a2_matrix.csv#107,
+speed,pp512,C,3b-mx-Q6_K.gguf,6.7861,t/s,,b4a2_matrix.csv#109,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-Q6_K.gguf,4.1181,t/s,,b4a2_matrix.csv#110,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-Q6_K.gguf,0.7184,ratio,,b4a2_matrix.csv#109,
+speed,pp512,D,3b-mx-Q6_K.gguf,18.7303,t/s,,b4a2_matrix.csv#111,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-Q6_K.gguf,4.2164,t/s,,b4a2_matrix.csv#112,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-Q6_K.gguf,0.4861,ratio,,b4a2_matrix.csv#111,
+speed,pp512,A,3b-mx-Q8_0.gguf,17.0672,t/s,,b4a2_matrix.csv#55,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-Q8_0.gguf,3.2968,t/s,,b4a2_matrix.csv#56,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-Q8_0.gguf,0.4426,ratio,,b4a2_matrix.csv#55,
+speed,pp512,B,3b-mx-Q8_0.gguf,14.5663,t/s,,b4a2_matrix.csv#49,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-Q8_0.gguf,3.3034,t/s,,b4a2_matrix.csv#50,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-Q8_0.gguf,1.0442,ratio,,b4a2_matrix.csv#49,
+speed,pp512,C,3b-mx-Q8_0.gguf,11.5206,t/s,,b4a2_matrix.csv#51,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-Q8_0.gguf,3.3061,t/s,,b4a2_matrix.csv#52,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-Q8_0.gguf,1.2196,ratio,,b4a2_matrix.csv#51,
+speed,pp512,D,3b-mx-Q8_0.gguf,17.2483,t/s,,b4a2_matrix.csv#53,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-Q8_0.gguf,3.2538,t/s,,b4a2_matrix.csv#54,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-Q8_0.gguf,0.4476,ratio,,b4a2_matrix.csv#53,
+speed,pp512,A,3b-mx-pure-Q3_K.gguf,8.1552,t/s,,b4a2_matrix.csv#125,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-pure-Q3_K.gguf,6.5550,t/s,,b4a2_matrix.csv#126,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-pure-Q3_K.gguf,0.2115,ratio,,b4a2_matrix.csv#125,
+speed,pp512,B,3b-mx-pure-Q3_K.gguf,8.1530,t/s,,b4a2_matrix.csv#127,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-pure-Q3_K.gguf,6.5541,t/s,,b4a2_matrix.csv#128,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-pure-Q3_K.gguf,0.5845,ratio,,b4a2_matrix.csv#127,
+speed,pp512,C,3b-mx-pure-Q3_K.gguf,8.1538,t/s,,b4a2_matrix.csv#121,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-pure-Q3_K.gguf,6.5680,t/s,,b4a2_matrix.csv#122,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-pure-Q3_K.gguf,0.8632,ratio,,b4a2_matrix.csv#121,
+speed,pp512,D,3b-mx-pure-Q3_K.gguf,8.1546,t/s,,b4a2_matrix.csv#123,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-pure-Q3_K.gguf,6.5596,t/s,,b4a2_matrix.csv#124,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-pure-Q3_K.gguf,0.2116,ratio,,b4a2_matrix.csv#123,
+speed,pp512,A,3b-mx-pure-Q4_K.gguf,22.4000,t/s,,b4a2_matrix.csv#115,single launch mean ± stddev_ts
+speed,tg128,A,3b-mx-pure-Q4_K.gguf,6.1349,t/s,,b4a2_matrix.csv#116,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,A,3b-mx-pure-Q4_K.gguf,0.5809,ratio,,b4a2_matrix.csv#115,
+speed,pp512,B,3b-mx-pure-Q4_K.gguf,14.0531,t/s,,b4a2_matrix.csv#117,single launch mean ± stddev_ts
+speed,tg128,B,3b-mx-pure-Q4_K.gguf,6.2089,t/s,,b4a2_matrix.csv#118,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,B,3b-mx-pure-Q4_K.gguf,1.0074,ratio,,b4a2_matrix.csv#117,
+speed,pp512,C,3b-mx-pure-Q4_K.gguf,14.0601,t/s,,b4a2_matrix.csv#119,single launch mean ± stddev_ts
+speed,tg128,C,3b-mx-pure-Q4_K.gguf,6.2159,t/s,,b4a2_matrix.csv#120,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,C,3b-mx-pure-Q4_K.gguf,1.4885,ratio,,b4a2_matrix.csv#119,
+speed,pp512,D,3b-mx-pure-Q4_K.gguf,22.3877,t/s,,b4a2_matrix.csv#113,single launch mean ± stddev_ts
+speed,tg128,D,3b-mx-pure-Q4_K.gguf,6.1332,t/s,,b4a2_matrix.csv#114,single launch mean ± stddev_ts
+speed_ratio,pp512/Q4_0,D,3b-mx-pure-Q4_K.gguf,0.5810,ratio,,b4a2_matrix.csv#113,
+decomposition,R_A,A,3b-mx-Q3_K_S.gguf,4.7299,ratio,,"b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19,b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61",
+decomposition,R_B,B,3b-mx-Q3_K_S.gguf,1.7109,ratio,,"b4a2_matrix.csv#21,b4a2_matrix.csv#23,b4a2_matrix.csv#25,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67",
+decomposition,R_C,C,3b-mx-Q3_K_S.gguf,1.1587,ratio,,"b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73",
+decomposition,R_A,A,3b-mx-pure-Q3_K.gguf,4.7286,ratio,,"b4a2_matrix.csv#125,b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61",
+decomposition,R_B,B,3b-mx-pure-Q3_K.gguf,1.7109,ratio,,"b4a2_matrix.csv#127,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67",
+decomposition,R_C,C,3b-mx-pure-Q3_K.gguf,1.1585,ratio,,"b4a2_matrix.csv#121,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73",
+decomposition,R_A,A,3b-mx-Q2_K.gguf,4.3160,ratio,,"b4a2_matrix.csv#95,b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61",
+decomposition,R_B,B,3b-mx-Q2_K.gguf,1.5605,ratio,,"b4a2_matrix.csv#89,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67",
+decomposition,R_C,C,3b-mx-Q2_K.gguf,1.0571,ratio,,"b4a2_matrix.csv#91,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73",
+decomposition,g,A/C,,4.0825,ratio,,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73",
+decomposition,repack alone (D÷C),A/B/C/D,,4.0794,ratio,,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73,b4a2_matrix.csv#75,b4a2_matrix.csv#77,b4a2_matrix.csv#79",
+decomposition,llamafile on top (A÷D),A/B/C/D,,1.0008,ratio,,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73,b4a2_matrix.csv#75,b4a2_matrix.csv#77,b4a2_matrix.csv#79",
+decomposition,overlap ((A÷B)÷(D÷C)),A/B/C/D,,0.6777,ratio,,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73,b4a2_matrix.csv#75,b4a2_matrix.csv#77,b4a2_matrix.csv#79",
+decode,tg128×bytes,A,3b-mx-IQ4_NL.gguf,"11,157,179,139",bytes·t/s,,b4a2_matrix.csv#42,ratio to Q4_0: 0.9990
+decode,tg128×bytes,B,3b-mx-IQ4_NL.gguf,"11,115,327,081",bytes·t/s,,b4a2_matrix.csv#44,ratio to Q4_0: 0.9996
+decode,tg128×bytes,C,3b-mx-IQ4_NL.gguf,"11,099,274,448",bytes·t/s,,b4a2_matrix.csv#46,ratio to Q4_0: 0.9961
+decode,tg128×bytes,D,3b-mx-IQ4_NL.gguf,"11,195,154,829",bytes·t/s,,b4a2_matrix.csv#48,ratio to Q4_0: 1.0022
+decode,tg128×bytes,A,3b-mx-Q2_K.gguf,"8,997,772,957",bytes·t/s,,b4a2_matrix.csv#96,ratio to Q4_0: 0.8057
+decode,tg128×bytes,B,3b-mx-Q2_K.gguf,"8,938,515,562",bytes·t/s,,b4a2_matrix.csv#90,ratio to Q4_0: 0.8038
+decode,tg128×bytes,C,3b-mx-Q2_K.gguf,"8,962,042,027",bytes·t/s,,b4a2_matrix.csv#92,ratio to Q4_0: 0.8043
+decode,tg128×bytes,D,3b-mx-Q2_K.gguf,"8,996,880,945",bytes·t/s,,b4a2_matrix.csv#94,ratio to Q4_0: 0.8054
+decode,tg128×bytes,A,3b-mx-Q3_K_M.gguf,"10,102,941,285",bytes·t/s,,b4a2_matrix.csv#86,ratio to Q4_0: 0.9046
+decode,tg128×bytes,B,3b-mx-Q3_K_M.gguf,"10,008,786,188",bytes·t/s,,b4a2_matrix.csv#88,ratio to Q4_0: 0.9001
+decode,tg128×bytes,C,3b-mx-Q3_K_M.gguf,"10,036,443,731",bytes·t/s,,b4a2_matrix.csv#82,ratio to Q4_0: 0.9007
+decode,tg128×bytes,D,3b-mx-Q3_K_M.gguf,"10,100,260,395",bytes·t/s,,b4a2_matrix.csv#84,ratio to Q4_0: 0.9042
+decode,tg128×bytes,A,3b-mx-Q3_K_S.gguf,"9,487,965,435",bytes·t/s,,"b4a2_matrix.csv#16,b4a2_matrix.csv#18,b4a2_matrix.csv#20",ratio to Q4_0: 0.8495
+decode,tg128×bytes,B,3b-mx-Q3_K_S.gguf,"9,421,100,058",bytes·t/s,,"b4a2_matrix.csv#22,b4a2_matrix.csv#24,b4a2_matrix.csv#26",ratio to Q4_0: 0.8472
+decode,tg128×bytes,C,3b-mx-Q3_K_S.gguf,"9,232,950,060",bytes·t/s,,"b4a2_matrix.csv#28,b4a2_matrix.csv#30,b4a2_matrix.csv#32",ratio to Q4_0: 0.8286
+decode,tg128×bytes,D,3b-mx-Q3_K_S.gguf,"9,489,742,793",bytes·t/s,,"b4a2_matrix.csv#10,b4a2_matrix.csv#12,b4a2_matrix.csv#14",ratio to Q4_0: 0.8495
+decode,tg128×bytes,A,3b-mx-Q4_0.gguf,"11,168,252,931",bytes·t/s,,"b4a2_matrix.csv#58,b4a2_matrix.csv#60,b4a2_matrix.csv#62",ratio to Q4_0: 1.0000
+decode,tg128×bytes,B,3b-mx-Q4_0.gguf,"11,119,843,959",bytes·t/s,,"b4a2_matrix.csv#64,b4a2_matrix.csv#66,b4a2_matrix.csv#68",ratio to Q4_0: 1.0000
+decode,tg128×bytes,C,3b-mx-Q4_0.gguf,"11,142,541,536",bytes·t/s,,"b4a2_matrix.csv#70,b4a2_matrix.csv#72,b4a2_matrix.csv#74",ratio to Q4_0: 1.0000
+decode,tg128×bytes,D,3b-mx-Q4_0.gguf,"11,170,959,999",bytes·t/s,,"b4a2_matrix.csv#76,b4a2_matrix.csv#78,b4a2_matrix.csv#80",ratio to Q4_0: 1.0000
+decode,tg128×bytes,A,3b-mx-Q4_K_M.gguf,"11,149,567,912",bytes·t/s,,b4a2_matrix.csv#8,ratio to Q4_0: 0.9983
+decode,tg128×bytes,B,3b-mx-Q4_K_M.gguf,"11,195,421,838",bytes·t/s,,b4a2_matrix.csv#2,ratio to Q4_0: 1.0068
+decode,tg128×bytes,C,3b-mx-Q4_K_M.gguf,"11,188,836,660",bytes·t/s,,b4a2_matrix.csv#4,ratio to Q4_0: 1.0042
+decode,tg128×bytes,D,3b-mx-Q4_K_M.gguf,"11,142,059,879",bytes·t/s,,b4a2_matrix.csv#6,ratio to Q4_0: 0.9974
+decode,tg128×bytes,A,3b-mx-Q4_K_S.gguf,"11,129,684,709",bytes·t/s,,b4a2_matrix.csv#38,ratio to Q4_0: 0.9965
+decode,tg128×bytes,B,3b-mx-Q4_K_S.gguf,"11,166,347,449",bytes·t/s,,b4a2_matrix.csv#40,ratio to Q4_0: 1.0042
+decode,tg128×bytes,C,3b-mx-Q4_K_S.gguf,"10,782,293,009",bytes·t/s,,b4a2_matrix.csv#34,ratio to Q4_0: 0.9677
+decode,tg128×bytes,D,3b-mx-Q4_K_S.gguf,"11,112,375,284",bytes·t/s,,b4a2_matrix.csv#36,ratio to Q4_0: 0.9948
+decode,tg128×bytes,A,3b-mx-Q5_K_M.gguf,"10,832,116,244",bytes·t/s,,b4a2_matrix.csv#100,ratio to Q4_0: 0.9699
+decode,tg128×bytes,B,3b-mx-Q5_K_M.gguf,"10,705,354,700",bytes·t/s,,b4a2_matrix.csv#102,ratio to Q4_0: 0.9627
+decode,tg128×bytes,C,3b-mx-Q5_K_M.gguf,"10,712,063,393",bytes·t/s,,b4a2_matrix.csv#104,ratio to Q4_0: 0.9614
+decode,tg128×bytes,D,3b-mx-Q5_K_M.gguf,"10,861,923,367",bytes·t/s,,b4a2_matrix.csv#98,ratio to Q4_0: 0.9723
+decode,tg128×bytes,A,3b-mx-Q6_K.gguf,"11,139,778,248",bytes·t/s,,b4a2_matrix.csv#106,ratio to Q4_0: 0.9975
+decode,tg128×bytes,B,3b-mx-Q6_K.gguf,"10,880,561,955",bytes·t/s,,b4a2_matrix.csv#108,ratio to Q4_0: 0.9785
+decode,tg128×bytes,C,3b-mx-Q6_K.gguf,"10,887,539,075",bytes·t/s,,b4a2_matrix.csv#110,ratio to Q4_0: 0.9771
+decode,tg128×bytes,D,3b-mx-Q6_K.gguf,"11,147,514,154",bytes·t/s,,b4a2_matrix.csv#112,ratio to Q4_0: 0.9979
+decode,tg128×bytes,A,3b-mx-Q8_0.gguf,"11,281,247,400",bytes·t/s,,b4a2_matrix.csv#56,ratio to Q4_0: 1.0101
+decode,tg128×bytes,B,3b-mx-Q8_0.gguf,"11,304,033,803",bytes·t/s,,b4a2_matrix.csv#50,ratio to Q4_0: 1.0166
+decode,tg128×bytes,C,3b-mx-Q8_0.gguf,"11,312,992,326",bytes·t/s,,b4a2_matrix.csv#52,ratio to Q4_0: 1.0153
+decode,tg128×bytes,D,3b-mx-Q8_0.gguf,"11,134,273,560",bytes·t/s,,b4a2_matrix.csv#54,ratio to Q4_0: 0.9967
+decode,tg128×bytes,A,3b-mx-pure-Q3_K.gguf,"9,104,483,009",bytes·t/s,,b4a2_matrix.csv#126,ratio to Q4_0: 0.8152
+decode,tg128×bytes,B,3b-mx-pure-Q3_K.gguf,"9,103,216,297",bytes·t/s,,b4a2_matrix.csv#128,ratio to Q4_0: 0.8186
+decode,tg128×bytes,C,3b-mx-pure-Q3_K.gguf,"9,122,503,093",bytes·t/s,,b4a2_matrix.csv#122,ratio to Q4_0: 0.8187
+decode,tg128×bytes,D,3b-mx-pure-Q3_K.gguf,"9,110,847,124",bytes·t/s,,b4a2_matrix.csv#124,ratio to Q4_0: 0.8156
+decode,tg128×bytes,A,3b-mx-pure-Q4_K.gguf,"11,138,584,364",bytes·t/s,,b4a2_matrix.csv#116,ratio to Q4_0: 0.9973
+decode,tg128×bytes,B,3b-mx-pure-Q4_K.gguf,"11,272,897,618",bytes·t/s,,b4a2_matrix.csv#118,ratio to Q4_0: 1.0138
+decode,tg128×bytes,C,3b-mx-pure-Q4_K.gguf,"11,285,565,117",bytes·t/s,,b4a2_matrix.csv#120,ratio to Q4_0: 1.0128
+decode,tg128×bytes,D,3b-mx-pure-Q4_K.gguf,"11,135,543,220",bytes·t/s,,b4a2_matrix.csv#114,ratio to Q4_0: 0.9968
+controls,Q3_K_S arm B vs arm A,A/B,3b-mx-Q3_K_S.gguf,-0.00%,%,PASS,"b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19,b4a2_matrix.csv#21,b4a2_matrix.csv#23,b4a2_matrix.csv#25",
+controls,Q4_0 arm A / arm B (paper context),A/B,3b-mx-Q4_0.gguf,2.7645,ratio,,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67",
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-IQ4_NL.gguf,1.0071,fraction,,b4a2_matrix.csv#41,
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-Q2_K.gguf,0.2383,fraction,,b4a2_matrix.csv#95,
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-Q3_K_M.gguf,0.5488,fraction,,b4a2_matrix.csv#85,
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-Q3_K_S.gguf,0.2106,fraction,,"b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19",
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-Q4_0.gguf,1.0071,fraction,,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61",
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-Q4_K_M.gguf,1.0067,fraction,,b4a2_matrix.csv#7,
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-Q4_K_S.gguf,1.0071,fraction,,b4a2_matrix.csv#37,
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-Q5_K_M.gguf,1.0072,fraction,,b4a2_matrix.csv#99,
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-Q6_K.gguf,1.0076,fraction,,b4a2_matrix.csv#105,
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-Q8_0.gguf,1.0077,fraction,,b4a2_matrix.csv#55,
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-pure-Q3_K.gguf,0.0000,fraction,,b4a2_matrix.csv#125,
+fastpath,repack_mib/mapped_mib (arm A),A,3b-mx-pure-Q4_K.gguf,1.0075,fraction,,b4a2_matrix.csv#115,
+memory,RSS peak,A,3b-mx-IQ4_NL.gguf,"3,839",MB,,b4a2_matrix.csv#41,
+memory,RSS peak,B,3b-mx-IQ4_NL.gguf,"2,022",MB,,b4a2_matrix.csv#43,
+memory,RSS peak,C,3b-mx-IQ4_NL.gguf,"2,022",MB,,b4a2_matrix.csv#45,
+memory,RSS peak,D,3b-mx-IQ4_NL.gguf,"3,839",MB,,b4a2_matrix.csv#47,
+memory,RSS peak,A,3b-mx-Q2_K.gguf,"1,795",MB,,b4a2_matrix.csv#95,
+memory,RSS peak,B,3b-mx-Q2_K.gguf,"1,485",MB,,b4a2_matrix.csv#89,
+memory,RSS peak,C,3b-mx-Q2_K.gguf,"1,486",MB,,b4a2_matrix.csv#91,
+memory,RSS peak,D,3b-mx-Q2_K.gguf,"1,794",MB,,b4a2_matrix.csv#93,
+memory,RSS peak,A,3b-mx-Q3_K_M.gguf,"2,673",MB,,b4a2_matrix.csv#85,
+memory,RSS peak,B,3b-mx-Q3_K_M.gguf,"1,794",MB,,b4a2_matrix.csv#87,
+memory,RSS peak,C,3b-mx-Q3_K_M.gguf,"1,794",MB,,b4a2_matrix.csv#81,
+memory,RSS peak,D,3b-mx-Q3_K_M.gguf,"2,673",MB,,b4a2_matrix.csv#83,
+memory,RSS peak,A,3b-mx-Q3_K_S.gguf,"1,965",MB,,"b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19",
+memory,RSS peak,B,3b-mx-Q3_K_S.gguf,"1,657",MB,,"b4a2_matrix.csv#21,b4a2_matrix.csv#23,b4a2_matrix.csv#25",
+memory,RSS peak,C,3b-mx-Q3_K_S.gguf,"1,656",MB,,"b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31",
+memory,RSS peak,D,3b-mx-Q3_K_S.gguf,"1,965",MB,,"b4a2_matrix.csv#9,b4a2_matrix.csv#11,b4a2_matrix.csv#13",
+memory,RSS peak,A,3b-mx-Q4_0.gguf,"3,820",MB,,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61",
+memory,RSS peak,B,3b-mx-Q4_0.gguf,"2,013",MB,,"b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67",
+memory,RSS peak,C,3b-mx-Q4_0.gguf,"2,013",MB,,"b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73",
+memory,RSS peak,D,3b-mx-Q4_0.gguf,"3,820",MB,,"b4a2_matrix.csv#75,b4a2_matrix.csv#77,b4a2_matrix.csv#79",
+memory,RSS peak,A,3b-mx-Q4_K_M.gguf,"4,015",MB,,b4a2_matrix.csv#7,
+memory,RSS peak,B,3b-mx-Q4_K_M.gguf,"2,111",MB,,b4a2_matrix.csv#1,
+memory,RSS peak,C,3b-mx-Q4_K_M.gguf,"2,111",MB,,b4a2_matrix.csv#3,
+memory,RSS peak,D,3b-mx-Q4_K_M.gguf,"4,015",MB,,b4a2_matrix.csv#5,
+memory,RSS peak,A,3b-mx-Q4_K_S.gguf,"3,841",MB,,b4a2_matrix.csv#37,
+memory,RSS peak,B,3b-mx-Q4_K_S.gguf,"2,024",MB,,b4a2_matrix.csv#39,
+memory,RSS peak,C,3b-mx-Q4_K_S.gguf,"2,024",MB,,b4a2_matrix.csv#33,
+memory,RSS peak,D,3b-mx-Q4_K_S.gguf,"3,841",MB,,b4a2_matrix.csv#35,
+memory,RSS peak,A,3b-mx-Q5_K_M.gguf,"4,590",MB,,b4a2_matrix.csv#99,
+memory,RSS peak,B,3b-mx-Q5_K_M.gguf,"2,400",MB,,b4a2_matrix.csv#101,
+memory,RSS peak,C,3b-mx-Q5_K_M.gguf,"2,400",MB,,b4a2_matrix.csv#103,
+memory,RSS peak,D,3b-mx-Q5_K_M.gguf,"4,590",MB,,b4a2_matrix.csv#97,
+memory,RSS peak,A,3b-mx-Q6_K.gguf,"5,200",MB,,b4a2_matrix.csv#105,
+memory,RSS peak,B,3b-mx-Q6_K.gguf,"2,706",MB,,b4a2_matrix.csv#107,
+memory,RSS peak,C,3b-mx-Q6_K.gguf,"2,706",MB,,b4a2_matrix.csv#109,
+memory,RSS peak,D,3b-mx-Q6_K.gguf,"5,200",MB,,b4a2_matrix.csv#111,
+memory,RSS peak,A,3b-mx-Q8_0.gguf,"6,591",MB,,b4a2_matrix.csv#55,
+memory,RSS peak,B,3b-mx-Q8_0.gguf,"3,447",MB,,b4a2_matrix.csv#49,
+memory,RSS peak,C,3b-mx-Q8_0.gguf,"3,447",MB,,b4a2_matrix.csv#51,
+memory,RSS peak,D,3b-mx-Q8_0.gguf,"6,415",MB,,b4a2_matrix.csv#53,
+memory,RSS peak,A,3b-mx-pure-Q3_K.gguf,"1,509",MB,,b4a2_matrix.csv#125,
+memory,RSS peak,B,3b-mx-pure-Q3_K.gguf,"1,510",MB,,b4a2_matrix.csv#127,
+memory,RSS peak,C,3b-mx-pure-Q3_K.gguf,"1,510",MB,,b4a2_matrix.csv#121,
+memory,RSS peak,D,3b-mx-pure-Q3_K.gguf,"1,509",MB,,b4a2_matrix.csv#123,
+memory,RSS peak,A,3b-mx-pure-Q4_K.gguf,"3,627",MB,,b4a2_matrix.csv#115,
+memory,RSS peak,B,3b-mx-pure-Q4_K.gguf,"1,916",MB,,b4a2_matrix.csv#117,
+memory,RSS peak,C,3b-mx-pure-Q4_K.gguf,"1,916",MB,,b4a2_matrix.csv#119,
+memory,RSS peak,D,3b-mx-pure-Q4_K.gguf,"3,626",MB,,b4a2_matrix.csv#113,
+scorecard,H1,,,"arm A: 1.000 (HIT) · arm B: 1.000 (HIT) · arm C: 1.000 (HIT) | abs: arm A abs 38.56 t/s: MISS (40–47) · arm B abs 13.95 t/s: MISS (29–43) · arm C abs 9.45 t/s: MISS (20–36) [stock clock, measured at 1800 MHz]",,"ratio HIT · HIT · HIT · abs 0/3 HIT (stock bands, measured at 1800 MHz)","b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73",Q4_0 — arm A 1.00 (abs 40–47) | arm B 1.00 (abs 29–43) | arm C 1.00 (abs 20–36)
+scorecard,H2,,,arm A: 0.211 (HIT) · arm B: 0.584 (MISS) · arm C: 0.863 (MISS),,HIT · MISS · MISS,"b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19,b4a2_matrix.csv#21,b4a2_matrix.csv#23,b4a2_matrix.csv#25,b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31",Q3_K_S — arm A 0.17–0.22 (modal 0.21) | arm B 0.19–0.32 (modal 0.26) | arm C 0.22–0.44 (modal 0.34)
+scorecard,H3,,,arm A: 0.277 (MISS) · arm B: 0.691 (MISS) · arm C: 1.021 (MISS),,MISS · MISS · MISS,"b4a2_matrix.csv#85,b4a2_matrix.csv#87,b4a2_matrix.csv#81",Q3_K_M — arm A 0.16–0.21 | arm B 0.18–0.30 | arm C 0.15–0.35
+scorecard,H4,,,arm A: 0.211 (MISS) · arm B: 0.584 (MISS) · arm C: 0.863 (MISS),,MISS · MISS · MISS,"b4a2_matrix.csv#125,b4a2_matrix.csv#127,b4a2_matrix.csv#121",pure-Q3_K — arm A 0.15–0.21 | arm B 0.17–0.30 | arm C 0.14–0.35
+scorecard,H5,,,arm A: 0.232 (MISS) · arm B: 0.641 (MISS) · arm C: 0.946 (MISS),,MISS · MISS · MISS,"b4a2_matrix.csv#95,b4a2_matrix.csv#89,b4a2_matrix.csv#91",Q2_K — arm A 0.08–0.20 | arm B 0.09–0.29 | arm C 0.07–0.34
+scorecard,H6,,,arm A: 0.575 (HIT) · arm B: 0.991 (MISS) · arm C: 1.464 (MISS),,HIT · MISS · MISS,"b4a2_matrix.csv#37,b4a2_matrix.csv#39,b4a2_matrix.csv#33",Q4_K_S — arm A 0.52–0.66 | arm B 0.45–0.71 | arm C 0.40–0.81
+scorecard,H7,,,arm A: 0.567 (HIT) · arm B: 0.881 (MISS) · arm C: 1.299 (MISS),,HIT · MISS · MISS,"b4a2_matrix.csv#7,b4a2_matrix.csv#1,b4a2_matrix.csv#3",Q4_K_M — arm A 0.50–0.62 | arm B 0.44–0.68 | arm C 0.39–0.78
+scorecard,H8,,,arm A: 0.581 (HIT) · arm B: 1.007 (MISS) · arm C: 1.488 (MISS),,HIT · MISS · MISS,"b4a2_matrix.csv#115,b4a2_matrix.csv#117,b4a2_matrix.csv#119",pure-Q4_K — arm A 0.50–0.62 | arm B 0.43–0.67 | arm C 0.38–0.77
+scorecard,H9,,,arm A: 0.482 (HIT) · arm B: 0.635 (MISS) · arm C: 0.937 (MISS),,HIT · MISS · MISS,"b4a2_matrix.csv#99,b4a2_matrix.csv#101,b4a2_matrix.csv#103",Q5_K_M — arm A 0.42–0.52 | arm B 0.37–0.57 | arm C 0.32–0.64
+scorecard,H10,,,arm A: 0.485 (HIT) · arm B: 0.487 (HIT) · arm C: 0.718 (MISS),,HIT · HIT · MISS,"b4a2_matrix.csv#105,b4a2_matrix.csv#107,b4a2_matrix.csv#109",Q6_K — arm A 0.40–0.50 | arm B 0.36–0.55 | arm C 0.31–0.62
+scorecard,H11,,,arm A: 0.443 (MISS) · arm B: 1.044 (MISS) · arm C: 1.220 (MISS),,MISS · MISS · MISS,"b4a2_matrix.csv#55,b4a2_matrix.csv#49,b4a2_matrix.csv#51",Q8_0 — arm A 0.33–0.42 | arm B 0.30–0.46 | arm C 0.26–0.52 ★ swap (pswpout 536 / 43054)
+scorecard,H12,,,arm A: 0.691 (MISS) · arm B: 0.677 (MISS) · arm C: 1.000 (MISS),,MISS · MISS · MISS,"b4a2_matrix.csv#41,b4a2_matrix.csv#43,b4a2_matrix.csv#45",IQ4_NL — arm A 0.30–0.55 | arm B 0.24–0.65 | arm C 0.20–0.72
+scorecard,R1,,,4.730,,HIT,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19","R_A (Q4_0 / Q3_K_S, arm A): 4.5–5.9, modal 4.7"
+scorecard,R2,,,1.711,,MISS,"b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67,b4a2_matrix.csv#21,b4a2_matrix.csv#23,b4a2_matrix.csv#25","R_B (repack-off build, arm B): 3.1–5.3, modal 3.8"
+scorecard,R3,,,4.082,,MISS,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73","g = Q4_0 arm A / arm C: 1.3–2.0, modal 1.6"
+scorecard,R4,,,1.159,,MISS,"b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73,b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31","R_C (arm C): ≈ R_A ÷ g = 2.3–4.5, modal 2.9"
+scorecard,R5,,,-0.00%,,HIT,"b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19,b4a2_matrix.csv#21,b4a2_matrix.csv#23,b4a2_matrix.csv#25","Q3_K_S arm B vs arm A (control): −6 % to +1 %, modal −2 %"
+scorecard,R6,,,2.765,,MISS,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67","Q4_0 arm A / arm B pp512: 1.10–1.45, modal 1.25"
+scorecard,R7,,,1.056,,HIT,"b4a2_matrix.csv#16,b4a2_matrix.csv#18,b4a2_matrix.csv#20,b4a2_matrix.csv#58,b4a2_matrix.csv#60,b4a2_matrix.csv#62",tg128(Q3_K_S) / tg128(Q4_0): 0.95–1.15
+scorecard,R8,,,0.723,,HIT,"b4a2_matrix.csv#106,b4a2_matrix.csv#58,b4a2_matrix.csv#60,b4a2_matrix.csv#62",tg128(Q6_K) / tg128(Q4_0): 0.62–0.75
+scorecard,R9,,,0.566,,HIT,"b4a2_matrix.csv#56,b4a2_matrix.csv#58,b4a2_matrix.csv#60,b4a2_matrix.csv#62",tg128(Q8_0) / tg128(Q4_0): 0.50–0.62 ★ swap (pswpout 536 / 43054)
+scorecard,H-Q3,,,arm A: FAIL · arm B: FAIL · arm C: FAIL · arm D: FAIL,,HIT,"b4a2_matrix.csv#42,b4a2_matrix.csv#96,b4a2_matrix.csv#86,b4a2_matrix.csv#16,b4a2_matrix.csv#18,b4a2_matrix.csv#20,b4a2_matrix.csv#58,b4a2_matrix.csv#60,b4a2_matrix.csv#62,b4a2_matrix.csv#8,b4a2_matrix.csv#38,b4a2_matrix.csv#100,b4a2_matrix.csv#106,b4a2_matrix.csv#56,b4a2_matrix.csv#126,b4a2_matrix.csv#116,b4a2_matrix.csv#44,b4a2_matrix.csv#90,b4a2_matrix.csv#88,b4a2_matrix.csv#22,b4a2_matrix.csv#24,b4a2_matrix.csv#26,b4a2_matrix.csv#64,b4a2_matrix.csv#66,b4a2_matrix.csv#68,b4a2_matrix.csv#2,b4a2_matrix.csv#40,b4a2_matrix.csv#102,b4a2_matrix.csv#108,b4a2_matrix.csv#50,b4a2_matrix.csv#128,b4a2_matrix.csv#118,b4a2_matrix.csv#46,b4a2_matrix.csv#92,b4a2_matrix.csv#82,b4a2_matrix.csv#28,b4a2_matrix.csv#30,b4a2_matrix.csv#32,b4a2_matrix.csv#70,b4a2_matrix.csv#72,b4a2_matrix.csv#74,b4a2_matrix.csv#4,b4a2_matrix.csv#34,b4a2_matrix.csv#104,b4a2_matrix.csv#110,b4a2_matrix.csv#52,b4a2_matrix.csv#122,b4a2_matrix.csv#120","Q3 rule: fails on this device, in every arm."
+scorecard,H-prob,,,R_C measured 1.159 → R_C ≤ 1.5 (p ≈ 0.05),,no HIT/MISS,"b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73,b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31",R_C ≥ 2.5 ≈ 0.8 | R_C in 1.5–2.5 ≈ 0.15 | R_C ≤ 1.5 ≈ 0.05
+scorecard,C1,,,4.730,,HIT,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#15,b4a2_matrix.csv#17,b4a2_matrix.csv#19","R_A (Q4_0 / Q3_K_S, normal build): 4.7-5.3"
+scorecard,C2,,,1.159,,MISS,"b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73,b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31","R_C (Q4_0 / Q3_K_S, no shortcuts): 2.4-3.1, centered on 2.7"
+scorecard,C3,,,4.082,,MISS,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73","g = Q4_0 normal / Q4_0 no shortcuts: about 1.5-2.2, centered near 1.85"
+scorecard,C4,,,2.765,,MISS,"b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61,b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67","Repack gain (Q4_0 normal / repack-off build): 1.15-1.9, centered on 1.5"
+scorecard,C5,,,1.711,,MISS,"b4a2_matrix.csv#63,b4a2_matrix.csv#65,b4a2_matrix.csv#67,b4a2_matrix.csv#21,b4a2_matrix.csv#23,b4a2_matrix.csv#25","R_B (repack-off build): about 2.5-4.6, centered near 3.3"
+scorecard,C6,,,0.575,,HIT,"b4a2_matrix.csv#37,b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61","Q4_K_S / Q4_0 reading speed, normal build: 0.55-0.78, centered on 0.65"
+scorecard,C7,,,arm A: FAIL · arm B: FAIL · arm C: FAIL,,HIT,"b4a2_matrix.csv#42,b4a2_matrix.csv#96,b4a2_matrix.csv#86,b4a2_matrix.csv#16,b4a2_matrix.csv#18,b4a2_matrix.csv#20,b4a2_matrix.csv#58,b4a2_matrix.csv#60,b4a2_matrix.csv#62,b4a2_matrix.csv#8,b4a2_matrix.csv#38,b4a2_matrix.csv#100,b4a2_matrix.csv#106,b4a2_matrix.csv#56,b4a2_matrix.csv#126,b4a2_matrix.csv#116,b4a2_matrix.csv#44,b4a2_matrix.csv#90,b4a2_matrix.csv#88,b4a2_matrix.csv#22,b4a2_matrix.csv#24,b4a2_matrix.csv#26,b4a2_matrix.csv#64,b4a2_matrix.csv#66,b4a2_matrix.csv#68,b4a2_matrix.csv#2,b4a2_matrix.csv#40,b4a2_matrix.csv#102,b4a2_matrix.csv#108,b4a2_matrix.csv#50,b4a2_matrix.csv#128,b4a2_matrix.csv#118,b4a2_matrix.csv#46,b4a2_matrix.csv#92,b4a2_matrix.csv#82,b4a2_matrix.csv#28,b4a2_matrix.csv#30,b4a2_matrix.csv#32,b4a2_matrix.csv#70,b4a2_matrix.csv#72,b4a2_matrix.csv#74,b4a2_matrix.csv#4,b4a2_matrix.csv#34,b4a2_matrix.csv#104,b4a2_matrix.csv#110,b4a2_matrix.csv#52,b4a2_matrix.csv#122,b4a2_matrix.csv#120","Decode rule (writing speed x file size constant within +-10% across formats): FAILS, in all three builds"
+scorecard,C8,,,R_C measured 1.159 → R_C ≤ 1.5 (p ≈ 0.03),,no HIT/MISS,"b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73,b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31",Confidence in the Q1 outcome (R_C): R_C >= 2.5: 80 % | R_C 1.5-2.5: 17 % | R_C <= 1.5: 3 %
+scorecard,cl-1,,,1.159,,MISS,"b4a2_matrix.csv#69,b4a2_matrix.csv#71,b4a2_matrix.csv#73,b4a2_matrix.csv#27,b4a2_matrix.csv#29,b4a2_matrix.csv#31",R_C about 1.5-2.5 (the middle band of the Q1 rule).
+scorecard,cl-2,,,0.575,,MISS,"b4a2_matrix.csv#37,b4a2_matrix.csv#57,b4a2_matrix.csv#59,b4a2_matrix.csv#61",Q4_K_S arm-A reading speed (pp512) about 0.6-1.1x Q4_0.

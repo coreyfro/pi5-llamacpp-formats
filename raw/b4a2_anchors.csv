@@ -1,0 +1,21 @@
+# build_commit=5aa3a6459 host=agent device=agent
+# cpu: Cortex-A76 | asimddp
+# throttle_history_bits16_19=0
+# governor: ondemand
+# vcgencmd_version: 2025/11/05 17:37:18
+# kernel: 6.18.50+rpt-rpi-2712
+# arm_config: arm_freq=1800 arm_freq_min=1800
+# script_sha256 format_matrix.sh=21ff6105a0ba26c766ec3e5803c33027c9edaeaeb9e3cd3476d8b926c779f547 run_matrix.sh=032297896a86755d06f0ffa1bf5a0f2a0dfc26e8f890048b878b2006d93cb2da
+# arm A build-default: GGML_CPU_KLEIDIAI:BOOL=OFF GGML_CPU_REPACK:BOOL=ON GGML_LLAMAFILE:BOOL=ON GGML_NATIVE:BOOL=ON GGML_VULKAN:BOOL=OFF 
+# arm B build-norepack: GGML_CPU_KLEIDIAI:BOOL=OFF GGML_CPU_REPACK:BOOL=OFF GGML_LLAMAFILE:BOOL=ON GGML_NATIVE:BOOL=ON GGML_VULKAN:BOOL=OFF 
+# arm C build-generic: GGML_CPU_KLEIDIAI:BOOL=OFF GGML_CPU_REPACK:BOOL=OFF GGML_LLAMAFILE:BOOL=OFF GGML_NATIVE:BOOL=ON GGML_VULKAN:BOOL=OFF 
+# arm D build-repackonly: GGML_CPU_KLEIDIAI:BOOL=OFF GGML_CPU_REPACK:BOOL=ON GGML_LLAMAFILE:BOOL=OFF GGML_NATIVE:BOOL=ON GGML_VULKAN:BOOL=OFF 
+ts,arm,file,sha256_16,bytes,test,avg_ts,stddev_ts,temp_c,throttled,memavail_mb,repack_mib,mapped_mib,max_rss_mb,contam,top_consumers,tmax_c,fmin_mhz,throttle_bits,armfmin_mhz,armfavg_mhz,stopped,kcompactd_ticks,pswpin,pswpout
+2026-11-21T06:02:10Z,A,hermes3b-gsq-gs32-allq4.gguf,4d2d3bc7208b00d8,1815608288,pp512,38.503045,0.045299,60.6,0,6418,1723.36,1724.03,3639,0,"wpa_sup+:0.0;wireplu+:0.0;watchdo+:0.0 ssh=3",65.5,1800,0,1800,1800,0,1,0,0
+2026-11-21T06:02:10Z,A,hermes3b-gsq-gs32-allq4.gguf,4d2d3bc7208b00d8,1815608288,tg128,6.166494,0.007323,60.6,0,6418,1723.36,1724.03,3639,0,"wpa_sup+:0.0;wireplu+:0.0;watchdo+:0.0 ssh=3",65.5,1800,0,1800,1800,0,1,0,0
+2026-11-21T06:08:11Z,A,hermes3b-orig-q3_k_s.gguf,31296a356ec54f24,1542845408,pp512,8.153786,0.000838,63.4,0,6409,308.23,1463.90,1965,0,"kworker+:1.0;wpa_sup+:0.0;wireplu+:0.0 ssh=3",71.6,1800,0,1800,1800,0,4,0,0
+2026-11-21T06:08:11Z,A,hermes3b-orig-q3_k_s.gguf,31296a356ec54f24,1542845408,tg128,6.155610,0.003131,63.4,0,6409,308.23,1463.90,1965,0,"kworker+:1.0;wpa_sup+:0.0;wireplu+:0.0 ssh=3",71.6,1800,0,1800,1800,0,4,0,0
+2026-11-21T11:24:32Z,A,hermes3b-gsq-gs32-allq4.gguf,4d2d3bc7208b00d8,1815608288,pp512,38.540754,0.006744,57.9,0,6679,1723.36,1724.03,3640,0,"wpa_sup+:0.0;wireplu+:0.0;watchdo+:0.0 ssh=3",67.2,1800,0,1800,1800,0,2,0,0
+2026-11-21T11:24:32Z,A,hermes3b-gsq-gs32-allq4.gguf,4d2d3bc7208b00d8,1815608288,tg128,6.150973,0.004619,57.9,0,6679,1723.36,1724.03,3640,0,"wpa_sup+:0.0;wireplu+:0.0;watchdo+:0.0 ssh=3",67.2,1800,0,1800,1800,0,2,0,0
+2026-11-21T11:30:32Z,A,hermes3b-orig-q3_k_s.gguf,31296a356ec54f24,1542845408,pp512,8.151916,0.000591,65.0,0,6671,308.23,1463.90,1965,0,"wpa_sup+:0.0;wireplu+:0.0;watchdo+:0.0 ssh=3",71.6,1800,0,1800,1800,0,3,0,0
+2026-11-21T11:30:32Z,A,hermes3b-orig-q3_k_s.gguf,31296a356ec54f24,1542845408,tg128,6.147885,0.003836,65.0,0,6671,308.23,1463.90,1965,0,"wpa_sup+:0.0;wireplu+:0.0;watchdo+:0.0 ssh=3",71.6,1800,0,1800,1800,0,3,0,0

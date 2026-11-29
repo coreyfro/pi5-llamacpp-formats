@@ -1,0 +1,333 @@
+[2026-11-21T05:44:27Z] === format_matrix START device=agent SIZES=3b PHASES=anchors,matrix SMOKE=0 CONTROL=0 SEED=20261103 FILES=all SOAK_SECS=300 SMOKE_ARM_CFG_MHZ=off ===
+[2026-11-21T05:44:27Z] models size=3b (shuffled, seed 20261103):
+[2026-11-21T05:44:27Z] === HEAT SOAK (target >=300s load + plateau within 1 °C; ceiling max(1200s, 3x pass) once >=2 passes; hard cap 12 passes; abort on throttle bits 0-2 / real clock >1% below configured arm_freq / > 84 °C; bit 3 recorded only) ===
+[2026-11-21T05:47:01Z] soak pass 1 temp=51.2 prev=none plateau=0(none) pass_s=154 elapsed=154s throttle_bits=0 during_pass_bits=0 armfmin=1800MHz freq=1800/1800MHz
+[2026-11-21T05:49:31Z] soak pass 2 temp=55.1 prev=51.2 plateau=0(none) pass_s=150 elapsed=304s throttle_bits=0 during_pass_bits=0 armfmin=1800MHz freq=1800/1800MHz
+[2026-11-21T05:52:00Z] soak pass 3 temp=56.8 prev=55.1 plateau=0(none) pass_s=149 elapsed=453s throttle_bits=0 during_pass_bits=0 armfmin=1800MHz freq=1800/1800MHz
+[2026-11-21T05:54:30Z] soak pass 4 temp=59.0 prev=56.8 plateau=0(none) pass_s=150 elapsed=603s throttle_bits=0 during_pass_bits=0 armfmin=1800MHz freq=1800/1800MHz
+[2026-11-21T05:57:00Z] soak pass 5 temp=62.8 prev=59.0 plateau=0(none) pass_s=150 elapsed=753s throttle_bits=0 during_pass_bits=0 armfmin=1800MHz freq=1800/1800MHz
+[2026-11-21T05:59:29Z] soak pass 6 temp=62.2 prev=62.8 plateau=1(pair) pass_s=149 elapsed=902s throttle_bits=0 during_pass_bits=0 armfmin=1800MHz freq=1800/1800MHz
+[2026-11-21T05:59:29Z] soak done 902s/6 passes temp=62.2 (last pass 149s, throttle_bits=0)
+[2026-11-21T05:59:59Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:00:09Z] witness try 1: idle=99.9%
+[2026-11-21T06:02:13Z] ROW A hermes3b-gsq-gs32-allq4.gguf pp512 avg=38.503045 sd=0.045299 T=60.6 thr=0 mem=6418 rp=1723.36 mp=1724.03 rss=3639MB nb=4.5% Tmax=65.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T06:02:13Z] ROW A hermes3b-gsq-gs32-allq4.gguf tg128 avg=6.166494 sd=0.007323 T=60.6 thr=0 mem=6418 rp=1723.36 mp=1724.03 rss=3639MB nb=4.5% Tmax=65.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T06:02:42Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:02:52Z] witness try 1: idle=99.9%
+[2026-11-21T06:08:14Z] ROW A hermes3b-orig-q3_k_s.gguf pp512 avg=8.153786 sd=0.000838 T=63.4 thr=0 mem=6409 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:08:14Z] ROW A hermes3b-orig-q3_k_s.gguf tg128 avg=6.155610 sd=0.003131 T=63.4 thr=0 mem=6409 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:08:14Z] EARLY_REF hermes3b-gsq-gs32-allq4.gguf: head=38.50 ref=42.23 diff=8.83% FAIL(informational — Amendment 3(d))
+[2026-11-21T06:08:14Z] EARLY_REF hermes3b-orig-q3_k_s.gguf: head=8.15 ref=9.07 diff=10.10% FAIL(informational — Amendment 3(d))
+[2026-11-21T06:08:14Z] arm order for 3b-mx-Q4_K_M.gguf: B C D A (launches/arm: 1)
+[2026-11-21T06:08:43Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:08:53Z] witness try 1: idle=99.9%
+[2026-11-21T06:12:59Z] ROW B 3b-mx-Q4_K_M.gguf pp512 avg=12.295452 sd=0.001493 T=60.6 thr=0 mem=6448 rp=0 mp=1918.35 rss=2111MB nb=2.7% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T06:12:59Z] ROW B 3b-mx-Q4_K_M.gguf tg128 avg=5.544006 sd=0.004670 T=60.6 thr=0 mem=6448 rp=0 mp=1918.35 rss=2111MB nb=2.7% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T06:13:23Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:13:33Z] witness try 1: idle=99.9%
+[2026-11-21T06:17:39Z] ROW C 3b-mx-Q4_K_M.gguf pp512 avg=12.273791 sd=0.003530 T=62.2 thr=0 mem=6438 rp=0 mp=1918.35 rss=2111MB nb=2.5% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:17:39Z] ROW C 3b-mx-Q4_K_M.gguf tg128 avg=5.540745 sd=0.001960 T=62.2 thr=0 mem=6438 rp=0 mp=1918.35 rss=2111MB nb=2.5% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:18:09Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:18:19Z] witness try 1: idle=99.9%
+[2026-11-21T06:21:17Z] ROW D 3b-mx-Q4_K_M.gguf pp512 avg=21.813593 sd=0.010040 T=63.9 thr=0 mem=6415 rp=1917.69 mp=1904.85 rss=4015MB nb=5.2% Tmax=68.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T06:21:17Z] ROW D 3b-mx-Q4_K_M.gguf tg128 avg=5.517581 sd=0.002938 T=63.9 thr=0 mem=6415 rp=1917.69 mp=1904.85 rss=4015MB nb=5.2% Tmax=68.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T06:21:47Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:21:57Z] witness try 1: idle=99.9%
+[2026-11-21T06:24:57Z] ROW A 3b-mx-Q4_K_M.gguf pp512 avg=21.876361 sd=0.008675 T=60.6 thr=0 mem=6416 rp=1917.69 mp=1904.85 rss=4015MB nb=6.1% Tmax=68.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T06:24:57Z] ROW A 3b-mx-Q4_K_M.gguf tg128 avg=5.521299 sd=0.012458 T=60.6 thr=0 mem=6416 rp=1917.69 mp=1904.85 rss=4015MB nb=6.1% Tmax=68.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T06:24:57Z] arm order for 3b-mx-Q3_K_S.gguf: D A B C (launches/arm: 3)
+[2026-11-21T06:24:57Z] launch 1/3 — D 3b-mx-Q3_K_S.gguf
+[2026-11-21T06:25:25Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:25:35Z] witness try 1: idle=99.9%
+[2026-11-21T06:30:57Z] ROW D 3b-mx-Q3_K_S.gguf pp512 avg=8.152045 sd=0.000251 T=65.5 thr=0 mem=6399 rp=308.23 mp=1463.90 rss=1965MB nb=1.6% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:30:57Z] ROW D 3b-mx-Q3_K_S.gguf tg128 avg=6.149053 sd=0.006832 T=65.5 thr=0 mem=6399 rp=308.23 mp=1463.90 rss=1965MB nb=1.6% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:30:57Z] launch 2/3 — D 3b-mx-Q3_K_S.gguf
+[2026-11-21T06:31:21Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:31:31Z] witness try 1: idle=99.9%
+[2026-11-21T06:36:54Z] ROW D 3b-mx-Q3_K_S.gguf pp512 avg=8.148937 sd=0.000358 T=65.0 thr=0 mem=6404 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:36:54Z] ROW D 3b-mx-Q3_K_S.gguf tg128 avg=6.151485 sd=0.001875 T=65.0 thr=0 mem=6404 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:36:54Z] launch 3/3 — D 3b-mx-Q3_K_S.gguf
+[2026-11-21T06:37:20Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:37:30Z] witness try 1: idle=99.9%
+[2026-11-21T06:42:52Z] ROW D 3b-mx-Q3_K_S.gguf pp512 avg=8.151351 sd=0.000180 T=65.5 thr=0 mem=6436 rp=308.23 mp=1463.90 rss=1965MB nb=1.8% Tmax=72.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:42:52Z] ROW D 3b-mx-Q3_K_S.gguf tg128 avg=6.150806 sd=0.001847 T=65.5 thr=0 mem=6436 rp=308.23 mp=1463.90 rss=1965MB nb=1.8% Tmax=72.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T06:42:52Z] launch 1/3 — A 3b-mx-Q3_K_S.gguf
+[2026-11-21T06:43:19Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:43:29Z] witness try 1: idle=100.0%
+[2026-11-21T06:48:51Z] ROW A 3b-mx-Q3_K_S.gguf pp512 avg=8.152971 sd=0.001230 T=63.9 thr=0 mem=6419 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T06:48:51Z] ROW A 3b-mx-Q3_K_S.gguf tg128 avg=6.150793 sd=0.002119 T=63.9 thr=0 mem=6419 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T06:48:51Z] launch 2/3 — A 3b-mx-Q3_K_S.gguf
+[2026-11-21T06:49:15Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:49:25Z] witness try 1: idle=99.9%
+[2026-11-21T06:54:48Z] ROW A 3b-mx-Q3_K_S.gguf pp512 avg=8.151839 sd=0.000611 T=67.2 thr=0 mem=6415 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=72.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T06:54:48Z] ROW A 3b-mx-Q3_K_S.gguf tg128 avg=6.149654 sd=0.000869 T=67.2 thr=0 mem=6415 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=72.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T06:54:48Z] launch 3/3 — A 3b-mx-Q3_K_S.gguf
+[2026-11-21T06:55:14Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T06:55:24Z] witness try 1: idle=99.9%
+[2026-11-21T07:00:46Z] ROW A 3b-mx-Q3_K_S.gguf pp512 avg=8.153536 sd=0.000316 T=66.1 thr=0 mem=6415 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T07:00:46Z] ROW A 3b-mx-Q3_K_S.gguf tg128 avg=6.147002 sd=0.004776 T=66.1 thr=0 mem=6415 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T07:00:46Z] launch 1/3 — B 3b-mx-Q3_K_S.gguf
+[2026-11-21T07:01:10Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:01:20Z] witness try 1: idle=99.9%
+[2026-11-21T07:06:43Z] ROW B 3b-mx-Q3_K_S.gguf pp512 avg=8.151758 sd=0.000612 T=64.5 thr=0 mem=6430 rp=0 mp=1463.90 rss=1657MB nb=1.6% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T07:06:43Z] ROW B 3b-mx-Q3_K_S.gguf tg128 avg=6.106315 sd=0.002617 T=64.5 thr=0 mem=6430 rp=0 mp=1463.90 rss=1657MB nb=1.6% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T07:06:43Z] launch 2/3 — B 3b-mx-Q3_K_S.gguf
+[2026-11-21T07:07:07Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:07:17Z] witness try 1: idle=99.9%
+[2026-11-21T07:12:39Z] ROW B 3b-mx-Q3_K_S.gguf pp512 avg=8.153844 sd=0.000202 T=66.7 thr=0 mem=6438 rp=0 mp=1463.90 rss=1656MB nb=1.6% Tmax=74.3 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T07:12:39Z] ROW B 3b-mx-Q3_K_S.gguf tg128 avg=6.109971 sd=0.002550 T=66.7 thr=0 mem=6438 rp=0 mp=1463.90 rss=1656MB nb=1.6% Tmax=74.3 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T07:12:39Z] launch 3/3 — B 3b-mx-Q3_K_S.gguf
+[2026-11-21T07:13:03Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:13:13Z] witness try 1: idle=99.9%
+[2026-11-21T07:18:36Z] ROW B 3b-mx-Q3_K_S.gguf pp512 avg=8.152933 sd=0.000817 T=68.8 thr=0 mem=6422 rp=0 mp=1463.90 rss=1656MB nb=1.5% Tmax=74.9 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T07:18:36Z] ROW B 3b-mx-Q3_K_S.gguf tg128 avg=6.062909 sd=0.073408 T=68.8 thr=0 mem=6422 rp=0 mp=1463.90 rss=1656MB nb=1.5% Tmax=74.9 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T07:18:36Z] launch 1/3 — C 3b-mx-Q3_K_S.gguf
+[2026-11-21T07:19:00Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:19:10Z] witness try 1: idle=100.0%
+[2026-11-21T07:24:32Z] ROW C 3b-mx-Q3_K_S.gguf pp512 avg=8.151210 sd=0.000032 T=71.0 thr=0 mem=6426 rp=0 mp=1463.90 rss=1656MB nb=1.3% Tmax=76.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=6 pswpin=0 pswpout=0
+[2026-11-21T07:24:32Z] ROW C 3b-mx-Q3_K_S.gguf tg128 avg=5.984365 sd=0.079838 T=71.0 thr=0 mem=6426 rp=0 mp=1463.90 rss=1656MB nb=1.3% Tmax=76.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=6 pswpin=0 pswpout=0
+[2026-11-21T07:24:32Z] launch 2/3 — C 3b-mx-Q3_K_S.gguf
+[2026-11-21T07:24:57Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:25:07Z] witness try 1: idle=99.9%
+[2026-11-21T07:30:31Z] ROW C 3b-mx-Q3_K_S.gguf pp512 avg=8.151812 sd=0.000302 T=67.2 thr=0 mem=6441 rp=0 mp=1463.90 rss=1656MB nb=1.7% Tmax=76.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T07:30:31Z] ROW C 3b-mx-Q3_K_S.gguf tg128 avg=5.958905 sd=0.048164 T=67.2 thr=0 mem=6441 rp=0 mp=1463.90 rss=1656MB nb=1.7% Tmax=76.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T07:30:31Z] launch 3/3 — C 3b-mx-Q3_K_S.gguf
+[2026-11-21T07:30:55Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:31:05Z] witness try 1: idle=99.9%
+[2026-11-21T07:36:29Z] ROW C 3b-mx-Q3_K_S.gguf pp512 avg=8.152101 sd=0.000718 T=66.1 thr=0 mem=6431 rp=0 mp=1463.90 rss=1656MB nb=1.8% Tmax=76.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T07:36:29Z] ROW C 3b-mx-Q3_K_S.gguf tg128 avg=5.986231 sd=0.095615 T=66.1 thr=0 mem=6431 rp=0 mp=1463.90 rss=1656MB nb=1.8% Tmax=76.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T07:36:29Z] arm order for 3b-mx-Q4_K_S.gguf: C D A B (launches/arm: 1)
+[2026-11-21T07:36:58Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:37:08Z] witness try 1: idle=99.9%
+[2026-11-21T07:40:53Z] ROW C 3b-mx-Q4_K_S.gguf pp512 avg=13.831290 sd=0.002097 T=66.1 thr=0 mem=6429 rp=0 mp=1831.40 rss=2024MB nb=2.4% Tmax=75.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T07:40:53Z] ROW C 3b-mx-Q4_K_S.gguf tg128 avg=5.591904 sd=0.016455 T=66.1 thr=0 mem=6429 rp=0 mp=1831.40 rss=2024MB nb=2.4% Tmax=75.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T07:41:24Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:41:34Z] witness try 1: idle=99.9%
+[2026-11-21T07:44:29Z] ROW D 3b-mx-Q4_K_S.gguf pp512 avg=22.174826 sd=0.008169 T=62.2 thr=0 mem=6413 rp=1830.73 mp=1817.90 rss=3841MB nb=6.6% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T07:44:29Z] ROW D 3b-mx-Q4_K_S.gguf tg128 avg=5.763091 sd=0.008617 T=62.2 thr=0 mem=6413 rp=1830.73 mp=1817.90 rss=3841MB nb=6.6% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T07:44:57Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:45:07Z] witness try 1: idle=99.9%
+[2026-11-21T07:48:00Z] ROW A 3b-mx-Q4_K_S.gguf pp512 avg=22.189739 sd=0.015924 T=61.1 thr=0 mem=6431 rp=1830.73 mp=1817.90 rss=3841MB nb=5.8% Tmax=70.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T07:48:00Z] ROW A 3b-mx-Q4_K_S.gguf tg128 avg=5.772068 sd=0.010768 T=61.1 thr=0 mem=6431 rp=1830.73 mp=1817.90 rss=3841MB nb=5.8% Tmax=70.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T07:48:25Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:48:35Z] witness try 1: idle=99.9%
+[2026-11-21T07:52:18Z] ROW B 3b-mx-Q4_K_S.gguf pp512 avg=13.826723 sd=0.000742 T=65.0 thr=0 mem=6431 rp=0 mp=1831.40 rss=2024MB nb=2.5% Tmax=72.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T07:52:18Z] ROW B 3b-mx-Q4_K_S.gguf tg128 avg=5.791082 sd=0.001004 T=65.0 thr=0 mem=6431 rp=0 mp=1831.40 rss=2024MB nb=2.5% Tmax=72.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T07:52:18Z] arm order for 3b-mx-IQ4_NL.gguf: A B C D (launches/arm: 1)
+[2026-11-21T07:52:47Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:52:57Z] witness try 1: idle=99.9%
+[2026-11-21T07:55:30Z] ROW A 3b-mx-IQ4_NL.gguf pp512 avg=26.639549 sd=0.019162 T=64.5 thr=0 mem=6396 rp=1829.23 mp=1816.40 rss=3839MB nb=4.1% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T07:55:30Z] ROW A 3b-mx-IQ4_NL.gguf tg128 avg=5.791051 sd=0.015427 T=64.5 thr=0 mem=6396 rp=1829.23 mp=1816.40 rss=3839MB nb=4.1% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T07:55:54Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T07:56:04Z] witness try 1: idle=100.0%
+[2026-11-21T08:00:57Z] ROW B 3b-mx-IQ4_NL.gguf pp512 avg=9.448181 sd=0.000859 T=65.5 thr=0 mem=6434 rp=0 mp=1829.90 rss=2022MB nb=2.0% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T08:00:57Z] ROW B 3b-mx-IQ4_NL.gguf tg128 avg=5.769328 sd=0.007315 T=65.5 thr=0 mem=6434 rp=0 mp=1829.90 rss=2022MB nb=2.0% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T08:01:21Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:01:31Z] witness try 1: idle=99.9%
+[2026-11-21T08:06:23Z] ROW C 3b-mx-IQ4_NL.gguf pp512 avg=9.445769 sd=0.000689 T=66.1 thr=0 mem=6436 rp=0 mp=1829.90 rss=2022MB nb=1.9% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T08:06:23Z] ROW C 3b-mx-IQ4_NL.gguf tg128 avg=5.760996 sd=0.043642 T=66.1 thr=0 mem=6436 rp=0 mp=1829.90 rss=2022MB nb=1.9% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T08:06:48Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:06:58Z] witness try 1: idle=99.9%
+[2026-11-21T08:09:31Z] ROW D 3b-mx-IQ4_NL.gguf pp512 avg=26.620951 sd=0.005597 T=64.5 thr=0 mem=6406 rp=1829.23 mp=1816.40 rss=3839MB nb=4.2% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T08:09:31Z] ROW D 3b-mx-IQ4_NL.gguf tg128 avg=5.810762 sd=0.004775 T=64.5 thr=0 mem=6406 rp=1829.23 mp=1816.40 rss=3839MB nb=4.2% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T08:09:31Z] arm order for 3b-mx-Q8_0.gguf: B C D A (launches/arm: 1)
+[2026-11-21T08:10:03Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:10:13Z] witness try 1: idle=99.9%
+[2026-11-21T08:14:45Z] ROW B 3b-mx-Q8_0.gguf pp512 avg=14.566334 sd=0.005473 T=61.7 thr=0 mem=6436 rp=0 mp=3255.90 rss=3447MB nb=3.4% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T08:14:45Z] ROW B 3b-mx-Q8_0.gguf tg128 avg=3.303442 sd=0.002074 T=61.7 thr=0 mem=6436 rp=0 mp=3255.90 rss=3447MB nb=3.4% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T08:15:09Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:15:19Z] witness try 1: idle=99.9%
+[2026-11-21T08:20:27Z] ROW C 3b-mx-Q8_0.gguf pp512 avg=11.520564 sd=0.001880 T=63.4 thr=0 mem=6435 rp=0 mp=3255.90 rss=3447MB nb=2.8% Tmax=74.3 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T08:20:27Z] ROW C 3b-mx-Q8_0.gguf tg128 avg=3.306060 sd=0.002279 T=63.4 thr=0 mem=6435 rp=0 mp=3255.90 rss=3447MB nb=2.8% Tmax=74.3 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T08:20:58Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:21:08Z] witness try 1: idle=99.9%
+[2026-11-21T08:25:28Z] ROW D 3b-mx-Q8_0.gguf pp512 avg=17.248272 sd=0.007986 T=60.0 thr=0 mem=6637 rp=3255.23 mp=3230.40 rss=6415MB nb=6.3% Tmax=67.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=45 pswpin=203 pswpout=43054
+[2026-11-21T08:25:28Z] ROW D 3b-mx-Q8_0.gguf tg128 avg=3.253832 sd=0.000531 T=60.0 thr=0 mem=6637 rp=3255.23 mp=3230.40 rss=6415MB nb=6.3% Tmax=67.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=45 pswpin=203 pswpout=43054
+[2026-11-21T08:26:01Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:26:11Z] witness try 1: idle=99.9%
+[2026-11-21T08:30:30Z] ROW A 3b-mx-Q8_0.gguf pp512 avg=17.067202 sd=0.038111 T=57.3 thr=0 mem=6634 rp=3255.23 mp=3230.40 rss=6591MB nb=6.4% Tmax=65.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=67 pswpin=105 pswpout=536
+[2026-11-21T08:30:30Z] ROW A 3b-mx-Q8_0.gguf tg128 avg=3.296783 sd=0.005285 T=57.3 thr=0 mem=6634 rp=3255.23 mp=3230.40 rss=6591MB nb=6.4% Tmax=65.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=67 pswpin=105 pswpout=536
+[2026-11-21T08:30:30Z] arm order for 3b-mx-Q4_0.gguf: A B C D (launches/arm: 3)
+[2026-11-21T08:30:30Z] launch 1/3 — A 3b-mx-Q4_0.gguf
+[2026-11-21T08:31:00Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:31:10Z] witness try 1: idle=99.9%
+[2026-11-21T08:33:21Z] ROW A 3b-mx-Q4_0.gguf pp512 avg=38.572349 sd=0.032599 T=57.9 thr=0 mem=6674 rp=1820.23 mp=1807.40 rss=3820MB nb=5.9% Tmax=65.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=74 pswpout=0
+[2026-11-21T08:33:21Z] ROW A 3b-mx-Q4_0.gguf tg128 avg=5.825333 sd=0.016772 T=57.9 thr=0 mem=6674 rp=1820.23 mp=1807.40 rss=3820MB nb=5.9% Tmax=65.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=74 pswpout=0
+[2026-11-21T08:33:21Z] launch 2/3 — A 3b-mx-Q4_0.gguf
+[2026-11-21T08:33:45Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:33:55Z] witness try 1: idle=99.9%
+[2026-11-21T08:36:06Z] ROW A 3b-mx-Q4_0.gguf pp512 avg=38.562822 sd=0.002046 T=57.3 thr=0 mem=6669 rp=1820.23 mp=1807.40 rss=3820MB nb=6.0% Tmax=65.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=27 pswpout=0
+[2026-11-21T08:36:06Z] ROW A 3b-mx-Q4_0.gguf tg128 avg=5.829788 sd=0.012367 T=57.3 thr=0 mem=6669 rp=1820.23 mp=1807.40 rss=3820MB nb=6.0% Tmax=65.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=27 pswpout=0
+[2026-11-21T08:36:06Z] launch 3/3 — A 3b-mx-Q4_0.gguf
+[2026-11-21T08:36:30Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:36:40Z] witness try 1: idle=99.9%
+[2026-11-21T08:38:51Z] ROW A 3b-mx-Q4_0.gguf pp512 avg=38.533326 sd=0.016658 T=57.9 thr=0 mem=6674 rp=1820.23 mp=1807.40 rss=3819MB nb=5.8% Tmax=63.9 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=1 pswpout=0
+[2026-11-21T08:38:51Z] ROW A 3b-mx-Q4_0.gguf tg128 avg=5.819155 sd=0.016293 T=57.9 thr=0 mem=6674 rp=1820.23 mp=1807.40 rss=3819MB nb=5.8% Tmax=63.9 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=1 pswpout=0
+[2026-11-21T08:38:51Z] launch 1/3 — B 3b-mx-Q4_0.gguf
+[2026-11-21T08:39:15Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:39:25Z] witness try 1: idle=99.9%
+[2026-11-21T08:43:07Z] ROW B 3b-mx-Q4_0.gguf pp512 avg=13.949471 sd=0.005983 T=65.5 thr=0 mem=6683 rp=0 mp=1820.90 rss=2013MB nb=2.4% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=148 pswpout=0
+[2026-11-21T08:43:07Z] ROW B 3b-mx-Q4_0.gguf tg128 avg=5.800083 sd=0.001535 T=65.5 thr=0 mem=6683 rp=0 mp=1820.90 rss=2013MB nb=2.4% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=148 pswpout=0
+[2026-11-21T08:43:07Z] launch 2/3 — B 3b-mx-Q4_0.gguf
+[2026-11-21T08:43:31Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:43:41Z] witness try 1: idle=99.9%
+[2026-11-21T08:47:23Z] ROW B 3b-mx-Q4_0.gguf pp512 avg=13.939113 sd=0.000840 T=66.1 thr=0 mem=6680 rp=0 mp=1820.90 rss=2013MB nb=2.3% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=3 pswpout=0
+[2026-11-21T08:47:23Z] ROW B 3b-mx-Q4_0.gguf tg128 avg=5.796523 sd=0.009635 T=66.1 thr=0 mem=6680 rp=0 mp=1820.90 rss=2013MB nb=2.3% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=3 pswpout=0
+[2026-11-21T08:47:23Z] launch 3/3 — B 3b-mx-Q4_0.gguf
+[2026-11-21T08:47:47Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:47:57Z] witness try 1: idle=99.9%
+[2026-11-21T08:51:39Z] ROW B 3b-mx-Q4_0.gguf pp512 avg=13.949199 sd=0.001169 T=69.4 thr=0 mem=6693 rp=0 mp=1820.90 rss=2013MB nb=2.4% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T08:51:39Z] ROW B 3b-mx-Q4_0.gguf tg128 avg=5.802864 sd=0.004905 T=69.4 thr=0 mem=6693 rp=0 mp=1820.90 rss=2013MB nb=2.4% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T08:51:39Z] launch 1/3 — C 3b-mx-Q4_0.gguf
+[2026-11-21T08:52:03Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:52:13Z] witness try 1: idle=99.8%
+[2026-11-21T08:57:05Z] ROW C 3b-mx-Q4_0.gguf pp512 avg=9.450561 sd=0.001676 T=65.0 thr=0 mem=6685 rp=0 mp=1820.90 rss=2013MB nb=2.0% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=1 pswpout=0
+[2026-11-21T08:57:05Z] ROW C 3b-mx-Q4_0.gguf tg128 avg=5.806550 sd=0.004762 T=65.0 thr=0 mem=6685 rp=0 mp=1820.90 rss=2013MB nb=2.0% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=1 pswpout=0
+[2026-11-21T08:57:05Z] launch 2/3 — C 3b-mx-Q4_0.gguf
+[2026-11-21T08:57:30Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T08:57:40Z] witness try 1: idle=99.9%
+[2026-11-21T09:02:32Z] ROW C 3b-mx-Q4_0.gguf pp512 avg=9.445200 sd=0.001010 T=65.0 thr=0 mem=6685 rp=0 mp=1820.90 rss=2013MB nb=2.0% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T09:02:32Z] ROW C 3b-mx-Q4_0.gguf tg128 avg=5.815192 sd=0.003779 T=65.0 thr=0 mem=6685 rp=0 mp=1820.90 rss=2013MB nb=2.0% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T09:02:32Z] launch 3/3 — C 3b-mx-Q4_0.gguf
+[2026-11-21T09:02:56Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:03:06Z] witness try 1: idle=99.9%
+[2026-11-21T09:07:59Z] ROW C 3b-mx-Q4_0.gguf pp512 avg=9.445886 sd=0.002311 T=66.1 thr=0 mem=6697 rp=0 mp=1820.90 rss=2013MB nb=2.0% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=1 pswpout=0
+[2026-11-21T09:07:59Z] ROW C 3b-mx-Q4_0.gguf tg128 avg=5.811922 sd=0.002209 T=66.1 thr=0 mem=6697 rp=0 mp=1820.90 rss=2013MB nb=2.0% Tmax=73.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=1 pswpout=0
+[2026-11-21T09:07:59Z] launch 1/3 — D 3b-mx-Q4_0.gguf
+[2026-11-21T09:08:23Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:08:33Z] witness try 1: idle=99.9%
+[2026-11-21T09:10:44Z] ROW D 3b-mx-Q4_0.gguf pp512 avg=38.520601 sd=0.027852 T=59.0 thr=0 mem=6666 rp=1820.23 mp=1807.40 rss=3820MB nb=5.6% Tmax=68.3 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T09:10:44Z] ROW D 3b-mx-Q4_0.gguf tg128 avg=5.807063 sd=0.024584 T=59.0 thr=0 mem=6666 rp=1820.23 mp=1807.40 rss=3820MB nb=5.6% Tmax=68.3 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T09:10:44Z] launch 2/3 — D 3b-mx-Q4_0.gguf
+[2026-11-21T09:11:08Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:11:18Z] witness try 1: idle=99.8%
+[2026-11-21T09:13:28Z] ROW D 3b-mx-Q4_0.gguf pp512 avg=38.533524 sd=0.026806 T=58.4 thr=0 mem=6673 rp=1820.23 mp=1807.40 rss=3820MB nb=5.9% Tmax=67.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T09:13:28Z] ROW D 3b-mx-Q4_0.gguf tg128 avg=5.826745 sd=0.003845 T=58.4 thr=0 mem=6673 rp=1820.23 mp=1807.40 rss=3820MB nb=5.9% Tmax=67.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T09:13:28Z] launch 3/3 — D 3b-mx-Q4_0.gguf
+[2026-11-21T09:13:53Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:14:03Z] witness try 1: idle=99.9%
+[2026-11-21T09:16:13Z] ROW D 3b-mx-Q4_0.gguf pp512 avg=38.558018 sd=0.001432 T=58.4 thr=0 mem=6669 rp=1820.23 mp=1807.40 rss=3820MB nb=6.1% Tmax=66.1 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=0 pswpin=3 pswpout=0
+[2026-11-21T09:16:13Z] ROW D 3b-mx-Q4_0.gguf tg128 avg=5.842803 sd=0.012489 T=58.4 thr=0 mem=6669 rp=1820.23 mp=1807.40 rss=3820MB nb=6.1% Tmax=66.1 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=0 pswpin=3 pswpout=0
+[2026-11-21T09:16:13Z] arm order for 3b-mx-Q3_K_M.gguf: C D A B (launches/arm: 1)
+[2026-11-21T09:16:42Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:16:52Z] witness try 1: idle=99.9%
+[2026-11-21T09:21:38Z] ROW C 3b-mx-Q3_K_M.gguf pp512 avg=9.639974 sd=0.001096 T=62.2 thr=0 mem=6689 rp=0 mp=1601.53 rss=1794MB nb=2.0% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T09:21:38Z] ROW C 3b-mx-Q3_K_M.gguf tg128 avg=5.948736 sd=0.006342 T=62.2 thr=0 mem=6689 rp=0 mp=1601.53 rss=1794MB nb=2.0% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T09:22:04Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:22:14Z] witness try 1: idle=99.8%
+[2026-11-21T09:26:42Z] ROW D 3b-mx-Q3_K_M.gguf pp512 avg=10.682823 sd=0.003225 T=62.2 thr=0 mem=6660 rp=878.98 mp=1601.53 rss=2673MB nb=3.1% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T09:26:42Z] ROW D 3b-mx-Q3_K_M.gguf tg128 avg=5.986561 sd=0.002698 T=62.2 thr=0 mem=6660 rp=878.98 mp=1601.53 rss=2673MB nb=3.1% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T09:27:08Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:27:18Z] witness try 1: idle=99.8%
+[2026-11-21T09:31:46Z] ROW A 3b-mx-Q3_K_M.gguf pp512 avg=10.687340 sd=0.001735 T=63.9 thr=0 mem=6676 rp=878.98 mp=1601.53 rss=2673MB nb=3.0% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T09:31:46Z] ROW A 3b-mx-Q3_K_M.gguf tg128 avg=5.988150 sd=0.004173 T=63.9 thr=0 mem=6676 rp=878.98 mp=1601.53 rss=2673MB nb=3.0% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=0 pswpout=0
+[2026-11-21T09:32:10Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:32:20Z] witness try 1: idle=99.9%
+[2026-11-21T09:37:06Z] ROW B 3b-mx-Q3_K_M.gguf pp512 avg=9.639559 sd=0.001423 T=62.8 thr=0 mem=6694 rp=0 mp=1601.53 rss=1794MB nb=2.0% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T09:37:06Z] ROW B 3b-mx-Q3_K_M.gguf tg128 avg=5.932343 sd=0.002004 T=62.8 thr=0 mem=6694 rp=0 mp=1601.53 rss=1794MB nb=2.0% Tmax=73.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=5 pswpin=0 pswpout=0
+[2026-11-21T09:37:06Z] arm order for 3b-mx-Q2_K.gguf: B C D A (launches/arm: 1)
+[2026-11-21T09:37:33Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:37:43Z] witness try 1: idle=99.9%
+[2026-11-21T09:42:38Z] ROW B 3b-mx-Q2_K.gguf pp512 avg=8.938764 sd=0.000405 T=61.1 thr=0 mem=6682 rp=0 mp=1293.28 rss=1485MB nb=1.8% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T09:42:38Z] ROW B 3b-mx-Q2_K.gguf tg128 avg=6.553490 sd=0.001105 T=61.1 thr=0 mem=6682 rp=0 mp=1293.28 rss=1485MB nb=1.8% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T09:43:03Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:43:13Z] witness try 1: idle=99.9%
+[2026-11-21T09:48:08Z] ROW C 3b-mx-Q2_K.gguf pp512 avg=8.935926 sd=0.001159 T=61.7 thr=0 mem=6678 rp=0 mp=1293.28 rss=1486MB nb=1.8% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T09:48:08Z] ROW C 3b-mx-Q2_K.gguf tg128 avg=6.570739 sd=0.002989 T=61.7 thr=0 mem=6678 rp=0 mp=1293.28 rss=1486MB nb=1.8% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T09:48:33Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:48:43Z] witness try 1: idle=99.9%
+[2026-11-21T09:53:38Z] ROW D 3b-mx-Q2_K.gguf pp512 avg=8.934199 sd=0.000517 T=63.9 thr=0 mem=6679 rp=308.23 mp=1293.28 rss=1794MB nb=1.8% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T09:53:38Z] ROW D 3b-mx-Q2_K.gguf tg128 avg=6.596282 sd=0.002642 T=63.9 thr=0 mem=6679 rp=308.23 mp=1293.28 rss=1794MB nb=1.8% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T09:54:05Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:54:15Z] witness try 1: idle=99.8%
+[2026-11-21T09:59:10Z] ROW A 3b-mx-Q2_K.gguf pp512 avg=8.934752 sd=0.000424 T=64.5 thr=0 mem=6668 rp=308.23 mp=1293.28 rss=1795MB nb=1.8% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T09:59:10Z] ROW A 3b-mx-Q2_K.gguf tg128 avg=6.596936 sd=0.001942 T=64.5 thr=0 mem=6668 rp=308.23 mp=1293.28 rss=1795MB nb=1.8% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T09:59:10Z] arm order for 3b-mx-Q5_K_M.gguf: D A B C (launches/arm: 1)
+[2026-11-21T09:59:45Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T09:59:55Z] witness try 1: idle=99.9%
+[2026-11-21T10:03:23Z] ROW D 3b-mx-Q5_K_M.gguf pp512 avg=18.569916 sd=0.008923 T=61.7 thr=0 mem=6668 rp=2206.44 mp=2190.60 rss=4590MB nb=5.2% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T10:03:23Z] ROW D 3b-mx-Q5_K_M.gguf tg128 avg=4.677528 sd=0.004444 T=61.7 thr=0 mem=6668 rp=2206.44 mp=2190.60 rss=4590MB nb=5.2% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T10:03:51Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:04:01Z] witness try 1: idle=100.0%
+[2026-11-21T10:07:29Z] ROW A 3b-mx-Q5_K_M.gguf pp512 avg=18.597475 sd=0.002965 T=60.6 thr=0 mem=6671 rp=2206.44 mp=2190.60 rss=4590MB nb=5.1% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=1 pswpout=0
+[2026-11-21T10:07:29Z] ROW A 3b-mx-Q5_K_M.gguf tg128 avg=4.664692 sd=0.004190 T=60.6 thr=0 mem=6671 rp=2206.44 mp=2190.60 rss=4590MB nb=5.1% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=1 pswpout=0
+[2026-11-21T10:07:53Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:08:03Z] witness try 1: idle=99.9%
+[2026-11-21T10:13:29Z] ROW B 3b-mx-Q5_K_M.gguf pp512 avg=8.858969 sd=0.000244 T=63.4 thr=0 mem=6683 rp=0 mp=2207.10 rss=2400MB nb=2.1% Tmax=68.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T10:13:29Z] ROW B 3b-mx-Q5_K_M.gguf tg128 avg=4.610104 sd=0.009402 T=63.4 thr=0 mem=6683 rp=0 mp=2207.10 rss=2400MB nb=2.1% Tmax=68.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T10:13:53Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:14:03Z] witness try 1: idle=99.9%
+[2026-11-21T10:19:28Z] ROW C 3b-mx-Q5_K_M.gguf pp512 avg=8.853490 sd=0.000842 T=61.7 thr=0 mem=6683 rp=0 mp=2207.10 rss=2400MB nb=2.0% Tmax=70.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T10:19:28Z] ROW C 3b-mx-Q5_K_M.gguf tg128 avg=4.612993 sd=0.014645 T=61.7 thr=0 mem=6683 rp=0 mp=2207.10 rss=2400MB nb=2.0% Tmax=70.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T10:19:28Z] arm order for 3b-mx-Q6_K.gguf: A B C D (launches/arm: 1)
+[2026-11-21T10:20:05Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:20:15Z] witness try 1: idle=99.9%
+[2026-11-21T10:23:55Z] ROW A 3b-mx-Q6_K.gguf pp512 avg=18.687061 sd=0.001285 T=61.7 thr=0 mem=6661 rp=2513.23 mp=2494.21 rss=5200MB nb=6.5% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T10:23:55Z] ROW A 3b-mx-Q6_K.gguf tg128 avg=4.213468 sd=0.004862 T=61.7 thr=0 mem=6661 rp=2513.23 mp=2494.21 rss=5200MB nb=6.5% Tmax=71.0 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T10:24:19Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:24:29Z] witness try 1: idle=99.9%
+[2026-11-21T10:31:16Z] ROW B 3b-mx-Q6_K.gguf pp512 avg=6.788570 sd=0.000629 T=62.2 thr=0 mem=6688 rp=0 mp=2513.90 rss=2706MB nb=1.7% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=6 pswpin=0 pswpout=0
+[2026-11-21T10:31:16Z] ROW B 3b-mx-Q6_K.gguf tg128 avg=4.115423 sd=0.002788 T=62.2 thr=0 mem=6688 rp=0 mp=2513.90 rss=2706MB nb=1.7% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=6 pswpin=0 pswpout=0
+[2026-11-21T10:31:40Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:31:50Z] witness try 1: idle=99.8%
+[2026-11-21T10:38:37Z] ROW C 3b-mx-Q6_K.gguf pp512 avg=6.786054 sd=0.000361 T=62.2 thr=0 mem=6686 rp=0 mp=2513.90 rss=2706MB nb=1.7% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T10:38:37Z] ROW C 3b-mx-Q6_K.gguf tg128 avg=4.118062 sd=0.002329 T=62.2 thr=0 mem=6686 rp=0 mp=2513.90 rss=2706MB nb=1.7% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T10:39:09Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:39:19Z] witness try 1: idle=99.8%
+[2026-11-21T10:43:00Z] ROW D 3b-mx-Q6_K.gguf pp512 avg=18.730341 sd=0.020518 T=65.0 thr=0 mem=6665 rp=2513.23 mp=2494.21 rss=5200MB nb=6.5% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T10:43:00Z] ROW D 3b-mx-Q6_K.gguf tg128 avg=4.216394 sd=0.005273 T=65.0 thr=0 mem=6665 rp=2513.23 mp=2494.21 rss=5200MB nb=6.5% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T10:43:00Z] arm order for 3b-mx-pure-Q4_K.gguf: D A B C (launches/arm: 1)
+[2026-11-21T10:43:32Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:43:42Z] witness try 1: idle=100.0%
+[2026-11-21T10:46:31Z] ROW D 3b-mx-pure-Q4_K.gguf pp512 avg=22.387651 sd=0.008044 T=59.0 thr=0 mem=6656 rp=1723.36 mp=1710.53 rss=3626MB nb=6.2% Tmax=68.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=0 pswpin=6 pswpout=0
+[2026-11-21T10:46:31Z] ROW D 3b-mx-pure-Q4_K.gguf tg128 avg=6.133230 sd=0.017828 T=59.0 thr=0 mem=6656 rp=1723.36 mp=1710.53 rss=3626MB nb=6.2% Tmax=68.8 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=0 pswpin=6 pswpout=0
+[2026-11-21T10:47:02Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:47:12Z] witness try 1: idle=99.9%
+[2026-11-21T10:49:59Z] ROW A 3b-mx-pure-Q4_K.gguf pp512 avg=22.400048 sd=0.005510 T=58.4 thr=0 mem=6657 rp=1723.36 mp=1710.53 rss=3627MB nb=5.2% Tmax=66.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T10:49:59Z] ROW A 3b-mx-pure-Q4_K.gguf tg128 avg=6.134905 sd=0.003511 T=58.4 thr=0 mem=6657 rp=1723.36 mp=1710.53 rss=3627MB nb=5.2% Tmax=66.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T10:50:23Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:50:33Z] witness try 1: idle=99.9%
+[2026-11-21T10:54:10Z] ROW B 3b-mx-pure-Q4_K.gguf pp512 avg=14.053103 sd=0.001233 T=59.0 thr=0 mem=6689 rp=0 mp=1724.03 rss=1916MB nb=3.0% Tmax=69.4 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T10:54:10Z] ROW B 3b-mx-pure-Q4_K.gguf tg128 avg=6.208882 sd=0.002816 T=59.0 thr=0 mem=6689 rp=0 mp=1724.03 rss=1916MB nb=3.0% Tmax=69.4 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=0 pswpout=0
+[2026-11-21T10:54:35Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:54:45Z] witness try 1: idle=100.0%
+[2026-11-21T10:58:20Z] ROW C 3b-mx-pure-Q4_K.gguf pp512 avg=14.060107 sd=0.003004 T=62.8 thr=0 mem=6682 rp=0 mp=1724.03 rss=1916MB nb=2.2% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=1 pswpout=0
+[2026-11-21T10:58:20Z] ROW C 3b-mx-pure-Q4_K.gguf tg128 avg=6.215859 sd=0.004622 T=62.8 thr=0 mem=6682 rp=0 mp=1724.03 rss=1916MB nb=2.2% Tmax=70.5 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=1 pswpin=1 pswpout=0
+[2026-11-21T10:58:20Z] arm order for 3b-mx-pure-Q3_K.gguf: C D A B (launches/arm: 1)
+[2026-11-21T10:58:46Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T10:58:57Z] witness try 1: idle=99.9%
+[2026-11-21T11:04:13Z] ROW C 3b-mx-pure-Q3_K.gguf pp512 avg=8.153816 sd=0.000336 T=68.8 thr=0 mem=6684 rp=0 mp=1317.12 rss=1510MB nb=1.2% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T11:04:13Z] ROW C 3b-mx-pure-Q3_K.gguf tg128 avg=6.567969 sd=0.003614 T=68.8 thr=0 mem=6684 rp=0 mp=1317.12 rss=1510MB nb=1.2% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T11:04:37Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T11:04:47Z] witness try 1: idle=99.8%
+[2026-11-21T11:10:05Z] ROW D 3b-mx-pure-Q3_K.gguf pp512 avg=8.154588 sd=0.000298 T=63.4 thr=0 mem=6686 rp=0 mp=1317.12 rss=1509MB nb=1.8% Tmax=72.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=1 pswpout=0
+[2026-11-21T11:10:05Z] ROW D 3b-mx-pure-Q3_K.gguf tg128 avg=6.559577 sd=0.007272 T=63.4 thr=0 mem=6686 rp=0 mp=1317.12 rss=1509MB nb=1.8% Tmax=72.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=4 pswpin=1 pswpout=0
+[2026-11-21T11:10:29Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T11:10:39Z] witness try 1: idle=99.9%
+[2026-11-21T11:15:57Z] ROW A 3b-mx-pure-Q3_K.gguf pp512 avg=8.155209 sd=0.000866 T=62.2 thr=0 mem=6687 rp=0 mp=1317.12 rss=1509MB nb=1.7% Tmax=72.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=1 pswpout=0
+[2026-11-21T11:15:57Z] ROW A 3b-mx-pure-Q3_K.gguf tg128 avg=6.554995 sd=0.004952 T=62.2 thr=0 mem=6687 rp=0 mp=1317.12 rss=1509MB nb=1.7% Tmax=72.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=1 pswpout=0
+[2026-11-21T11:16:22Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T11:16:32Z] witness try 1: idle=99.9%
+[2026-11-21T11:21:50Z] ROW B 3b-mx-pure-Q3_K.gguf pp512 avg=8.153018 sd=0.000248 T=62.8 thr=0 mem=6687 rp=0 mp=1317.12 rss=1510MB nb=1.8% Tmax=72.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T11:21:50Z] ROW B 3b-mx-pure-Q3_K.gguf tg128 avg=6.554083 sd=0.003291 T=62.8 thr=0 mem=6687 rp=0 mp=1317.12 rss=1510MB nb=1.8% Tmax=72.7 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T11:22:18Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T11:22:28Z] witness try 1: idle=100.0%
+[2026-11-21T11:24:35Z] ROW A hermes3b-gsq-gs32-allq4.gguf pp512 avg=38.540754 sd=0.006744 T=57.9 thr=0 mem=6679 rp=1723.36 mp=1724.03 rss=3640MB nb=5.8% Tmax=67.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T11:24:35Z] ROW A hermes3b-gsq-gs32-allq4.gguf tg128 avg=6.150973 sd=0.004619 T=57.9 thr=0 mem=6679 rp=1723.36 mp=1724.03 rss=3640MB nb=5.8% Tmax=67.2 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=2 pswpin=0 pswpout=0
+[2026-11-21T11:25:03Z] MEM_RESET ok (drop_caches=3, compact_memory=1, 20s wait)
+[2026-11-21T11:25:13Z] witness try 1: idle=99.9%
+[2026-11-21T11:30:35Z] ROW A hermes3b-orig-q3_k_s.gguf pp512 avg=8.151916 sd=0.000591 T=65.0 thr=0 mem=6671 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T11:30:35Z] ROW A hermes3b-orig-q3_k_s.gguf tg128 avg=6.147885 sd=0.003836 T=65.0 thr=0 mem=6671 rp=308.23 mp=1463.90 rss=1965MB nb=1.7% Tmax=71.6 Fmin=1800MHz ArmFmin=1800MHz ArmFavg=1800MHz tbits=0 contam=0 stopped=0 kc=3 pswpin=0 pswpout=0
+[2026-11-21T11:30:35Z] ANCHOR_DRIFT hermes3b-gsq-gs32-allq4.gguf: head=38.50 tail=38.54 drift=0.10% PASS
+[2026-11-21T11:30:35Z] ANCHOR_REF hermes3b-gsq-gs32-allq4.gguf: head=38.50 ref=42.23 diff=8.83% FAIL(informational — Amendment 3(d))
+[2026-11-21T11:30:35Z] ANCHOR_DRIFT hermes3b-orig-q3_k_s.gguf: head=8.15 tail=8.15 drift=0.02% PASS
+[2026-11-21T11:30:35Z] ANCHOR_REF hermes3b-orig-q3_k_s.gguf: head=8.15 ref=9.07 diff=10.10% FAIL(informational — Amendment 3(d))
+[2026-11-21T11:30:35Z] === MATRIX_DONE ===
+[2026-11-21T11:30:35Z] anchors.csv: 8 rows
+[2026-11-21T11:30:35Z] matrix.csv: 128 rows
+[2026-11-21T11:30:35Z] control.csv: 42 rows
+[2026-11-21T11:30:35Z] smoke_A.csv: 2 rows
+[2026-11-21T11:30:35Z] smoke_B.csv: 4 rows
+[2026-11-21T11:30:35Z] smoke_C.csv: 2 rows
+[2026-11-21T11:30:35Z] smoke_D.csv: 2 rows
+[2026-11-21T11:30:35Z] LAUNCHER_EXIT=0
