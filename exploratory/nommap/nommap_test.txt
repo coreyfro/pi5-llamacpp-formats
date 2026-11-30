@@ -1,0 +1,9 @@
+file  | build               | mmap | pp512 t/s | peak RSS MiB | system memory taken MiB | swap-outs
+Q4_0  | default (repack on) | on   |      38.7 |         3820 |                    2088 | 0
+Q4_0  | default (repack on) | off  |      38.6 |         2512 |                    2485 | 0
+Q4_0  | no repack           | on   |      14.0 |         2013 |                     232 | 0
+Q4_0  | no repack           | off  |      13.9 |         2013 |                    2039 | 0
+Q8_0  | default (repack on) | on   |      17.3 |         6678 |                    3555 | 0
+Q8_0  | default (repack on) | off  |      17.3 |         4129 |                    4244 | 0
+Q8_0  | no repack           | on   |      14.5 |         3448 |                     331 | 0
+Q8_0  | no repack           | off  |      14.6 |         3448 |                    3581 | 0
